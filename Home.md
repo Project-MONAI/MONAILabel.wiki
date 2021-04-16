@@ -4,7 +4,7 @@ This wiki presents more technical details or discussions about MONAI-label codeb
 
 ## These pages are available now:
 * [Project overview](Overview)
-* [DeepEdit](Working-Groups-Meeting-Notes-and-Proposals)
+* [DeepEdit](DeepEdit)
 
 ## Related links
 * [Website](https://monai.io/)
