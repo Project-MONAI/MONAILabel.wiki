@@ -4,6 +4,7 @@ This wiki presents more technical details or discussions about MONAI-label codeb
 
 ## These pages are available now:
 * [Project overview](Overview)
+* [Use-cases](Use-cases)
 * [DeepEdit](DeepEdit)
 
 ## Related links
