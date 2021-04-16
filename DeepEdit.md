@@ -1,0 +1,1 @@
+![DeepEditor Schema](https://github.com/SachidanandAlle/MONAI-label/blob/main/docs/images/deepEditor.png)
