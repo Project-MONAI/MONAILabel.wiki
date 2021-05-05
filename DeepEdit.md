@@ -1,1 +1,1 @@
-[DeepEdit](https://docs.google.com/drawings/d/1VHCQmgsXzR3Ai-OlXkNstOB4Ybzg7DO59a4zgeQ6wZk/edit?usp=sharing)
+![DeepEdit Schema](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/deepEdit_training.png)
