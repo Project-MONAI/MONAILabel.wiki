@@ -1,6 +1,6 @@
 Welcome to the MONAI-label wiki!
 
-This wiki presents more technical details or discussions about MONAI-label codebase. As a starting point, users can check the [README](https://github.com/SachidanandAlle/MONAI-label/blob/main/README.md) file. 
+This wiki presents more technical details or discussions about MONAI-label codebase. As a starting point, users can check the [README](https://github.com/Project-MONAI/MONAILabel/blob/main/README.md) file. 
 
 ## These pages are available now:
 * [Project overview](Overview)
@@ -10,6 +10,6 @@ This wiki presents more technical details or discussions about MONAI-label codeb
 ## Related links
 * [Website](https://monai.io/)
 * [API documentation](https://monai.readthedocs.io/en/latest/)
-* [Source code](https://github.com/SachidanandAlle/MONAI-label)
-* [Issue tracker](https://github.com/SachidanandAlle/MONAI-label/issues)
-* [Wiki](https://github.com/SachidanandAlle/MONAI-label/wiki)
+* [Source code](https://github.com/Project-MONAI/MONAILabel)
+* [Issue tracker](https://github.com/Project-MONAI/MONAILabel/issues)
+* [Wiki](https://github.com/Project-MONAI/MONAILabel/wiki)
