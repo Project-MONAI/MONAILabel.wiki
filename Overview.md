@@ -32,3 +32,7 @@ The MONAI-label engine is a component that integrates all MONAI-label functional
 # Algorithms
 
 Available algorithms are DeepEdit, DeepGrow, U-Nets, and different active learning techniques
+
+# MONAILabel Apps
+
+Available Apps are: DeepEdit for heart, DeepEdit for Spleen, DeepGrow for heart, DeepGrow for spleen.
