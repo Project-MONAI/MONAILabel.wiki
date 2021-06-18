@@ -8,7 +8,7 @@ MONAI Label reduces the time and effort of annotating new datasets and enables t
 * MONAI Label allows researchers and developers to make continuous improvements to their apps by allowing them to interact with their apps at the user would.
 * End-users (clinicians, technologists, and annotators in general) benefit from AI continuously learning and becoming better at understanding what the end-user is trying to annotate.
 
-This wiki presents more technical details or discussions about MONAI-label codebase. As a starting point, users can check the [README](https://github.com/Project-MONAI/MONAILabel/blob/main/README.md) file. 
+For a quickstart on MONAI Label please visit the [README](https://github.com/Project-MONAI/MONAILabel/blob/main/README.md) file. 
 
 ## These pages are available now:
 * [Project overview](Overview)
