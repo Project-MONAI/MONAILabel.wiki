@@ -16,13 +16,13 @@ MONAI Label aims to fill the gap between developers creating new annotation appl
 
 It is a software application that developers designed to run on the MONAILabel server. It is where researchers or developers define their own pipeline to facilitate the image annotation process. They can use the Slicer plugin or customize their own to process input and outputs to the App using. An example of this is the DeepEdit, which uses clicks provide by the user to facilitate the annotation.
 
-- What is the difference between DeepGrow and DeepEdit?
-- Does MONAILabel work for multiple labels?
-- Does MONAILabel support multimodality images?
-- What is the difference between MONAILabel and NVIDIA AI-Assisted Annotation tool? 
-- Which image modalities MONAILabel supports?
-- Can I use other libraries different from MONAI to create a MONAILabel App?
-- Does MONAILabel support other inputs such as ROI, Line, or closes curves from Slicer?
+- **What is the difference between DeepGrow and DeepEdit?**
+- **Does MONAILabel work for multiple labels?**
+- **Does MONAILabel support multimodality images?**
+- **What is the difference between MONAILabel and NVIDIA AI-Assisted Annotation tool?** 
+- **Which image modalities MONAILabel supports?**
+- **Can I use other libraries different from MONAI to create a MONAILabel App?**
+- **Does MONAILabel support other inputs such as ROI, Line, or closes curves from Slicer?**
 
 ## Quickstart
 
