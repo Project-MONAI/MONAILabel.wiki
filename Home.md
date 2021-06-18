@@ -1,4 +1,12 @@
-Welcome to the MONAI-label wiki!
+### What is MONAI Label?
+
+MONAI Label is an Annotation-as-a-Service (AaaS) tool that allows researchers to develop and deploy AI-based annotation apps and make them available for use to clinicians and other researchers alike. MONAI Label application developers build labeling apps in a __serverless__ way, and their labeling apps are exposed as a service through the MONAI Label Server.
+
+### Why use MONAI Label?
+
+MONAI Label reduces the time and effort of annotating new datasets and enables the adaptation of AI to the task at hand by continuously learning from user interactions and data.
+* MONAI Label allows researchers and developers to make continuous improvements to their apps by allowing them to interact with their apps at the user would.
+* End-users (clinicians, technologists, and annotators in general) benefit from AI continuously learning and becoming better at understanding what the end-user is trying to annotate.
 
 This wiki presents more technical details or discussions about MONAI-label codebase. As a starting point, users can check the [README](https://github.com/Project-MONAI/MONAILabel/blob/main/README.md) file. 
 
