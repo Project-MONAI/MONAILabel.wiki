@@ -1,5 +1,6 @@
 * [ ] Update wiki pages
   * [ ] HOME page to provide intuitive overview of the project
+  * [ ] FAQs
   * [ ] Update overview page with additional high-level details of the MONAI Label project
   * [ ] Detailed explanations
     * [ ] Basic Key tools of MONAI Label
