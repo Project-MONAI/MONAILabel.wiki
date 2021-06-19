@@ -1,6 +1,6 @@
 ## What is MONAI Label?
 
-MONAI Label is an Annotation-as-a-Service (AaaS) tool that allows researchers to develop and deploy AI-based annotation apps and make them available for use to clinicians and other researchers alike. MONAI Label application developers build labeling apps in a __serverless__ way, and their labeling apps are exposed as a service through the MONAI Label Server.
+MONAI Label is the Gym for medical image annotation. It is an Annotation-as-a-Service (AaaS) tool that allows researchers to develop and deploy AI-based annotation apps and make them available for use to clinicians and other researchers alike. MONAI Label application developers build labeling apps in a __serverless__ way, and their labeling apps are exposed as a service through the MONAI Label Server.
 
 ## Why use MONAI Label?
 
@@ -14,15 +14,36 @@ MONAI Label aims to fill the gap between developers creating new annotation appl
 
 - **What is a MONAILabel App?**
 
-It is a software application that developers designed to run on the MONAILabel server. It is where researchers or developers define their own pipeline to facilitate the image annotation process. They can use the Slicer plugin or customize their own to process input and outputs to the App using. An example of this is the DeepEdit, which uses clicks provide by the user to facilitate the annotation.
+It is a software application that developers designed to run on the MONAILabel server. It is where researchers or developers define their own pipeline to facilitate the image annotation process. They can use the provided Slicer MONAI Label plugin or customize their own to process inputs and outputs sent to the App. An example of this is DeepEdit, which uses clicks provided by the user/clinician to facilitate the image annotation.
 
 - **What is the difference between DeepGrow and DeepEdit?**
+
+
+
 - **Does MONAILabel work for multiple labels?**
+
+The provided MONAI Label Apps in version 0.1 were developed to work on single-label annotation. However, MONAI Label can easily support Apps that work for multiple label annotation.
+
+- **Which image modalities MONAI Label supports?**
+
+Users can develop MONAI Label Apps for any modality they want. Version 0.1 of MONAI Label made Apps available to work on CT and MR images. 
+
 - **Does MONAILabel support multimodality images?**
-- **What is the difference between MONAILabel and NVIDIA AI-Assisted Annotation tool?** 
-- **Which image modalities MONAILabel supports?**
+
+Yes, but this depends more on the viewer than the MONAI Label Apps. Users can easily create Apps that process multimodality images. 
+
+- **What is the difference between MONAILabel and NVIDIA Clara AI-Assisted Annotation (AIAA) tool?** 
+
+For now, MONAI label is targeted for a single researchers/clinician user with a workstation. Whereas NVIDIA Clara AIAA can scale for multiple annotators being served from the same Annotation server using different clients. Another main difference is that MONAI Label allows the user to create App to train and test their own pipeline. NVIDIA Clara AIAA was mainly developed to perform inference.
+
 - **Can I use other libraries different from MONAI to create a MONAILabel App?**
+
+Yes, users can use any library they like. However, MONAI Label team recommends the use of MONAI as the primary library to create AI models. 
+
+
 - **Does MONAILabel support other inputs such as ROI, Line, or closes curves from Slicer?**
+
+Yes, users can send to the server any file their App uses as input. It can be points, segmentations, ROIs, etc
 
 ## Quickstart
 
