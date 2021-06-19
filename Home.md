@@ -54,7 +54,7 @@ For a quickstart on MONAI Label please visit the [README](https://github.com/Pro
 * [Project overview](Overview)
 * [Use-cases](Use-cases)
 * [DeepEdit](DeepEdit)
-* [Key tools of MONAI Label](Key tools of MONAI Label)
+* [Key tools of MONAI Label](Tools)
 
 ## Related links
 * [Website](https://monai.io/)
