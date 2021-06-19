@@ -18,6 +18,7 @@ It is a software application that developers designed to run on the MONAILabel s
 
 - **What is the difference between DeepGrow and DeepEdit?**
 
+DeepGrow is a click-based interactive segmentation model, where the user can guide the segmentation with positive and negative clicks. The positive clicks are intended to guide the segmentation towards the region of interest while the negative clicks are used for neglecting the background (Sakinis, T., "Interactive segmentation of medical images through fully convolutional neural networks", <i>arXiv e-prints</i>, 2019.). DeepEdit combines this model with a standard segmentation model that only uses the only images to segment the organ of interest.
 
 
 - **Does MONAILabel work for multiple labels?**
