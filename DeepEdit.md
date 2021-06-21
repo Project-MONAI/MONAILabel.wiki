@@ -15,6 +15,12 @@ Performance examples for left atrium and spleen DeepEdit App:
 
 ### Left Atrium App:
 
+Assumptions made to create this plot:
+
+- We used the Heart MSD dataset (4 images for validation and 16 for training)
+- A skilled user takes 10 minutes to manually segment the left atrium in cardiac MR image
+- One epoch using 2 images took aprox. 30 seconds. Adding an image makes the epoch take 10 more seconds
+
 ![DeepEdit - Left Atrium](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/validation_left_atrium.png)
 
 ### Spleen App:
