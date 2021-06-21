@@ -2,11 +2,11 @@
 
 The MONAI Label is a server-client system that facilitates interactive medical image annotation by using AI. It is an open-source and easy-to-install ecosystem that can run locally on a machine with one or two GPUs. Both server and client work on the same machine, so initially it doesn't support multiple users or communication with an external database. It shares the same principles with MONAI. This means it is modular, Pythonic, Extensible, Easy to debug, User friendly and Portable (use components/workflows via Python “import”)
 
-MONAI-label is composed of the following key components: 
+MONAI Label is composed of the following key components: 
 
 - Viewer (3D Slicer or OHIF)
 - Viewer client 
-- MONAI-label engine
+- MONAI Label engine
 - Algorithms (DeepGrow, DeepEdit, Active Learning techniques, deep learning models, etc)
 
 
@@ -23,11 +23,11 @@ It is an open-source and web-based medical image viewer. OHIF viewer supports Di
 
 # Viewer client
 
-This component handles calls/events created by the viewer and/or the available algorithms in the MONAI-label engine. 
+This component handles calls/events created by the viewer and/or the available algorithms in the MONAI Label engine. 
 
-# MONAI-label engine
+# MONAI Label engine
 
-The MONAI-label engine is a component that integrates all MONAI-label functionalities (active learning techniques, DeepEdit, DeepGrow, etc). It also has a REST API that allows communication between the MONAI-OHIF client and the engine itself. 
+The MONAI Label engine is a component that integrates all MONAI Label functionalities (active learning techniques, DeepEdit, DeepGrow, etc). It also has a REST API that allows communication between the MONAI OHIF client and the engine itself. 
 
 # Algorithms
 
@@ -35,4 +35,6 @@ Available algorithms are DeepEdit, DeepGrow, U-Nets, and different active learni
 
 # MONAILabel Apps
 
-Available Apps are: DeepEdit for heart, DeepEdit for Spleen, DeepGrow for heart, DeepGrow for spleen.
+Sample apps included with MONAI Label currently are the following.
+* Left-ventricle semantic segmentation in the heart using both DeepEdit an DeepGrow.
+* Spleen semantic segmentation using both DeepEdit and DeepGrow.
