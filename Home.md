@@ -19,6 +19,7 @@ For a quickstart on MONAI Label please visit the [README](https://github.com/Pro
 * [Use-cases](Use-cases)
 * [DeepEdit](DeepEdit)
 * [Key tools of MONAI Label](Tools)
+* [FAQ](https://github.com/Project-MONAI/MONAILabel/wiki/FAQ)
 
 ## Related links
 * [Website](https://monai.io/)
