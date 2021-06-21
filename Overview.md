@@ -1,4 +1,4 @@
-# MONAI-label
+# MONAI Label
 
 The MONAI Label is a server-client system that facilitates interactive medical image annotation by using AI. It is an open-source and easy-to-install ecosystem that can run locally on a machine with one or two GPUs. Both server and client work on the same machine, so initially it doesn't support multiple users or communication with an external database. It shares the same principles with MONAI. This means it is modular, Pythonic, Extensible, Easy to debug, User friendly and Portable (use components/workflows via Python “import”)
 
