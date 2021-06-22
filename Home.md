@@ -18,6 +18,7 @@ For a quickstart on MONAI Label please visit the [README](https://github.com/Pro
 * [Project overview](Overview)
 * [Use-cases](Use-cases)
 * [DeepEdit](DeepEdit)
+* [DeepGrow](DeepGrow)
 * [Key tools of MONAI Label](Tools)
 * [FAQ](https://github.com/Project-MONAI/MONAILabel/wiki/FAQ)
 
