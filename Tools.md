@@ -7,9 +7,16 @@ MONAI Label App
 - **[Active Learning Technique](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/strategy.py):** Currently, MONAI Label offers all the necessary call back needed to implement active learning techniques. However, for version 0.1, MONAI Label Apps used the simplest random sampling technique to fetch the next image.
 
 
-- **[Inference class](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/infer.py):** 
-- **[Training class](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/train.py):**
-- **Custom transforms:**
-- **Main file:** 
-- **Info file:**
-- **Custom requirements file:**
+- **[Inference class](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/infer.py):** This interface (class) allows the developer to use or define the inference task in the MONAI Label App. 
+
+- **[Training class](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/train.py):** This interface (class) allows the developer to use or redefine the training task for their own MONAI Label App
+
+- **Custom transforms:** In this file developers can create their custom transforms to apply on the dataset before, after, or during training the AI algorithm.
+
+
+- **Main file:** In this file developers can instantiate the [App class/interface](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/app.py) to create their own MONAI Label App
+
+- **Info file:** In this YAML file users can specify the different hyperparameters needed in the MONAI Label App
+
+
+- **Custom requirements file:** Custom requirements for the MONAI Label App
