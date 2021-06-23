@@ -1,6 +1,6 @@
 ## What is MONAI Label?
 
-MONAI Label is the Gym for medical image annotation. It is an Annotation-as-a-Service (AaaS) tool that allows researchers to develop and deploy AI-based annotation apps and make them available for use to clinicians and other researchers alike. MONAI Label application developers build labeling apps in a __serverless__ way, and their labeling apps are exposed as a service through the MONAI Label Server.
+MONAILabel is an intelligent open source image labeling and learning tool that enables users to create annotated datasets and build AI annotation models for clinical evaluation. MONAI Label enables application developers to build labeling apps in a __serverless__ way, where  labeling apps are exposed as a service through the MONAI Label Server.
 
 ## Why use MONAI Label?
 
