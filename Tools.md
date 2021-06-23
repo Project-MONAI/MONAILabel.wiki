@@ -1,6 +1,6 @@
 Basic Key tools of MONAI Label:
 
-## Tree structure of a MONAILabel App:
+## Classes and Interfaces of a MONAI Label App:
 
 MONAI Label App
 
