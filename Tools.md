@@ -4,7 +4,7 @@ Basic Key tools of MONAI Label:
 
 MONAI Label App
 
-- **[Active Learning Technique](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/strategy.py):** Currently, MONAI Label offers all the necessary call back needed to implement active learning techniques. However, for version 0.1, MONAI Label Apps used the simplest random sampling technique to fetch the next image.
+- **[Active Learning Technique](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/strategy.py):** Currently, MONAI Label offers all the necessary call backs needed to implement active learning techniques. However, for version 0.1, MONAI Label Apps used the simplest random sampling technique to fetch the next image. More info can be found in the [Active Learning](https://github.com/Project-MONAI/MONAILabel/wiki/Active-Learning) Section
 
 
 - **[Inference class](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/infer.py):** This interface (class) allows the developer to use or define the inference task in the MONAI Label App. 
