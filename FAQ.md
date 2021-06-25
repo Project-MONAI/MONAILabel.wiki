@@ -30,6 +30,6 @@ For now, MONAI label is targeted for a single researchers/clinician user with a 
 Yes, users can use any library they like. However, MONAI Label team recommends the use of MONAI as the primary library to create AI models. 
 
 
-- **Does MONAILabel support other inputs such as ROI, Line, or closes curves from Slicer?**
+- **Does MONAILabel support other inputs such as ROI, Line, or closed curves from Slicer?**
 
-Yes, users can send to the server any file their App uses as input. It can be points, segmentations, ROIs, etc
+Yes, users can send to the server any file their App uses as input. It can be points, segmentations, ROIs, etc. To do this, users can start from the current Slicer module and create their custom Slicer module that communicates with a MONAI Label App.
