@@ -22,3 +22,11 @@ Deepgrow specific hyper-parameters can be found at Lines 110 and 111:
 max_val_interactions=20,`
 
 The training process of Deepgrow is dependent upon the number of clicks or positive & negative guidance points that are provided in a training pair sample before the deep learning model takes a complete step of forward-backward pass. Performance of it has been shown to be optimal for 10-20 clicks in Sakinis et. al. We do not recommend manual tuning of this parameter.
+
+### Batchsize
+
+DeepGrow 3D is quite memory intensive and we do not recommend increasing your batch size to more than 1, if you do not have a GPU with greater than 12GB of memory.
+
+For DeepGrow 2D the batchsize is set to 4. These hyper-parameters can be configured at Lines 123-124.
+
+
