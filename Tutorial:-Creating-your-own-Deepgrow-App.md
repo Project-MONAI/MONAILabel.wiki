@@ -9,4 +9,8 @@ However, we recommend to not disable it as a set of pre-trained weights allows f
 
 Both the models Deepgrow 2D & 3D have a specific input model size. For CT, Deepgrow 2D is not known have any effects with the model input size yet if the user wants they can modify it as per their need on Line 57. 
 
-For Deepgrow 3D a similar modification can be made at Line 45: `model_size=(128, 192, 192)`
+For Deepgrow 3D a similar modification can be made at Line 45: `model_size=(128, 192, 192)`. The performance of Deepgrow 3D can moderately depend upon the input size, a smaller size is viable for smaller organs and a larger size for bigger organs such as Liver etc.
+
+Deepgrow specific hyper-parameters can be found at Lines 110 and 111:
+`                    max_train_interactions=15,`
+                    `max_val_interactions=20,`
