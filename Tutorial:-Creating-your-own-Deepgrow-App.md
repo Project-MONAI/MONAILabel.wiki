@@ -11,7 +11,7 @@ Both the models Deepgrow 2D & 3D have a specific input model size. For CT, Deepg
 
 For Deepgrow 3D a similar modification can be made at Line 45: `model_size=(128, 192, 192)`. The performance of Deepgrow 3D can moderately depend upon the input size, a smaller size is viable for smaller organs and a larger size for bigger organs such as Liver etc.
 
-#DeepGrow specific hyper-parameters
+## DeepGrow specific hyper-parameters
 
 Deepgrow specific hyper-parameters can be found at Lines 110 and 111:
 `max_train_interactions=15,
