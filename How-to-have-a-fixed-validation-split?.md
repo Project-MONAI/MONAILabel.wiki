@@ -8,6 +8,6 @@ This can be done easily in the custom app that is being created by the user. The
 The above line can just be replaced with the entire datastore being assigned to the training data list such as:
 `train_d = self.datastore().datalist()`
 
-`val_d = Give your own dictionary here in the same format as in the datastore, please make sure the keys are consistent of the image and label`
+`val_d = Give your own dictionary as a datastore {} here in the same format as in the datastore, make sure the keys are consistent as image and label`
 
 
