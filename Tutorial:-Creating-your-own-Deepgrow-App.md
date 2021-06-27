@@ -1,6 +1,6 @@
 The simplest way to start off creating your own app is to clone a copy of any one of the sample-apps and then edit your way through. The below article will cover guidelines on what to modify for a smooth app creation experience.
 
-We will be using the [Deepgrow Spleen App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow_spleen) as an example. 
+We will be using the [Deepgrow Spleen App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow_spleen) as an example. First, we will modify the ``main.py`` 
 
 Line 20-39: These define the network structure and download a set of pre-trained weights for good initialization for training. They can be disabled by commenting out Line 67:
 `resources = [(self.data[k]["path"][0], self.data[k]["url"]) for k in self.data.keys()]`
