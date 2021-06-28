@@ -12,7 +12,7 @@ MONAI Label aims to fill the gap between developers creating new annotation appl
 
 ## Quickstart
 
-For a quickstart on MONAI Label please visit the [README](https://github.com/Project-MONAI/MONAILabel/blob/main/README.md) file. For detailed information on the project, use cases, annotation paradigms please see below.
+For a quickstart on MONAI Label please read the [README](https://github.com/Project-MONAI/MONAILabel/blob/main/README.md) file. For detailed information on the project, use cases, annotation paradigms please see below.
 
 ## Project Details
 * [Project overview](Overview)
