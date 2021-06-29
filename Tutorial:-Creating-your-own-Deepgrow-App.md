@@ -29,4 +29,9 @@ DeepGrow 3D is quite memory intensive and we do not recommend increasing your ba
 
 For DeepGrow 2D the batchsize is set to 4. These hyper-parameters can be configured at Lines 123-124.
 
+## Bring your Additional Components
+
+### Additional Transforms
+
+If there and if only if there occurs a situation where there is a need of a transform that does not exist in Project MONAI, additional transforms can be introduced [here](https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/deepgrow_spleen/lib/transforms.py).
 
