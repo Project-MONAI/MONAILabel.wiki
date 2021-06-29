@@ -1,6 +1,6 @@
 DeepGrow is a click based interactive segmentation model, where the user can guide the segmentation with positive and negative clicks. The positive clicks are intended to guide the segmentation towards the region of interest while the negative clicks are used for neglecting the background. It is  based on prior work from Sakinis et. al 2019.
 
-![image](https://drive.google.com/file/d/1AHahOhifp1NZZhqiJRL8ALqFdwLhmcoN/view)
+![image](https://drive.google.com/uc?export=view&id=1AHahOhifp1NZZhqiJRL8ALqFdwLhmcoN)
 
 Deepgrow as a model can generalize to multiple imaging modalities such Magnetic Resonance Imaging, Computed Tomography etc. 
 
