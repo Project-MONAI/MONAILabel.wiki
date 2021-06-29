@@ -12,4 +12,4 @@ It can also be adapted as an application in the MONAI Label framework. Here the 
 
 References:
 
-[1] 
+[1] Sakinis, Tomas, et al. "Interactive segmentation of medical images through fully convolutional neural networks." arXiv preprint arXiv:1903.08205 (2019).
