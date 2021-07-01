@@ -7,6 +7,7 @@
 - [What is the difference between MONAILabel and NVIDIA Clara AI-Assisted Annotation (AIAA) tool?](#aiaa)
 - [Can I use other libraries different from MONAI to create a MONAILabel App?](#libraries)
 - [Does MONAILabel support other inputs such as ROI, Line, or closed curves from Slicer?](#alternative-annotation)
+- [How to create a fixed validation split while training and updating models?](#fixedsplit)
 
 #### **What is a MONAILabel App?** <a id="whatis"></a>
 
@@ -43,3 +44,18 @@ Yes, users can use any library they like. However, MONAI Label team recommends t
 #### **Does MONAILabel support other inputs such as ROI, Line, or closed curves from Slicer?** <a id="alternative-annotation"></a>
 
 Yes, users can send to the server any file their App uses as input. It can be points, segmentations, ROIs, etc. To do this, users can start from the current Slicer module and create their custom Slicer module that communicates with a MONAI Label App.
+
+#### **How to create a fixed validation split while training and updating models?** <a id="fixedsplit"></a>
+
+Currently the 'Model Update' process based on the validation split hyper-parameter randomly selects the 3D volumes for the validation. However, it is possible that a user/developer would want to fix the validation split as they might be interested in observing the consistent performance improvements over a fixed set.
+
+This can be done easily in the custom app that is being created by the user. The template for a custom app always has main.py. For e.g the specific use case of [Deepgrow Spleen App]( https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/deepgrow_spleen/main.py), please look at the following lines of code in the `main.py`:
+
+`# Datalist for train/validation`
+`train_d, val_d = self.partition_datalist(self.datastore().datalist(), request.get("val_split", 0.2))`
+
+The above line can just be replaced with the entire datastore being assigned to the training data list such as:
+`train_d = self.datastore().datalist()`
+
+`val_d = Give your own dictionary as a datastore {} here in the same format as in the datastore, make sure the keys are consistent as image and label`
+
