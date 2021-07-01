@@ -23,7 +23,7 @@ Assumptions/conditions made to create this plot:
 
 ![DeepEdit - Left Atrium](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/validation_left_atrium.png)
 
-### Spleen App:
+### [Spleen App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit_spleen):
 
 Assumptions/conditions made to create this plot:
 
