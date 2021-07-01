@@ -36,6 +36,7 @@ For DeepGrow 2D the batchsize is set to 4.
 If there occurs a situation where there is a need of a transform that does not exist in Project MONAI, additional transforms can be introduced [here](https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/deepgrow_spleen/lib/transforms.py).
 
 References:
+
 [1] Erhan, Dumitru, et al. "Why does unsupervised pre-training help deep learning?." Proceedings of the thirteenth international conference on artificial intelligence and statistics. JMLR Workshop and Conference Proceedings, 2010.
 
 [2] He, Kaiming, Ross Girshick, and Piotr Dollár. "Rethinking imagenet pre-training." Proceedings of the IEEE/CVF International Conference on Computer Vision. 2019.
