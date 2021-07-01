@@ -4,12 +4,12 @@ Basic Key tools of MONAI Label:
 
 MONAI Label App
 
-- **[Active Learning Technique](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/strategy.py):** Currently, MONAI Label offers all the necessary call backs needed to implement active learning techniques. However, for version 0.1, MONAI Label Apps used the simplest random sampling technique to fetch the next image. More info can be found in the [Active Learning](https://github.com/Project-MONAI/MONAILabel/wiki/Active-Learning) Section
+- **[Active Learning](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/strategy.py):** Currently, MONAI Label offers all the necessary call backs needed to implement active learning techniques. However, for version 0.1, MONAI Label Apps used the simplest random sampling technique to fetch the next image. More info can be found in the [Active Learning](https://github.com/Project-MONAI/MONAILabel/wiki/Active-Learning) Section
 
 
-- **[Inference class](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/infer.py):** This interface (class) allows the developer to use or define the inference task in the MONAI Label App. 
+- **[Inference](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/infer.py):** This interface (class) allows the developer to use or define the inference task in the MONAI Label App. 
 
-- **[Training class](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/train.py):** This interface (class) allows the developer to use or redefine the training task for their own MONAI Label App
+- **[Training](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/train.py):** This interface (class) allows the developer to use or redefine the training task for their own MONAI Label App
 
 - **Custom transforms:** In this file developers can create their custom transforms to apply on the dataset before, after, or during training the AI algorithm.
 
