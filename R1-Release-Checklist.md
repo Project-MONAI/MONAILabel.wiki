@@ -2,7 +2,7 @@
   * [X] HOME page to provide intuitive overview of the project
   * [ ] FAQs
     * [ ] How to have a fixed validation split while conducting experiments? (_Done by Vish_)
-  * [ ] Update overview page with additional high-level details of the MONAI Label project
+  * [X] Update overview page with additional high-level details of the MONAI Label project
   * [ ] Detailed explanations
     * [ ] Basic Key tools of MONAI Label
     * [ ] What is "Infer"?
