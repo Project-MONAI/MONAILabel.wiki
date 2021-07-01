@@ -4,11 +4,13 @@ The MONAI Label is a server-client system that facilitates interactive medical i
 
 MONAI Label is composed of the following key components: 
 
-- Viewer (3D Slicer or OHIF)
-- Viewer client 
-- MONAI Label engine
-- Algorithms (DeepGrow, DeepEdit, Active Learning techniques, deep learning models, etc)
-
+- MONAI Label Server
+- MONAI Label Sample Apps
+  - DeepGrow
+  - DeepEdit
+  - UNet
+- MONAI Label Sample Datasets
+- 3DSlicer Viewer
 
 # Viewer
 
