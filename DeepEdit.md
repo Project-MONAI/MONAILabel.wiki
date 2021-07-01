@@ -11,7 +11,7 @@ DeepEdit is an algorithm that combines the power of two models in one single arc
 ![DeepEdit Schema for Testing](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/DeepEdit_testing.png)
 
 
-Performance examples for left atrium and spleen DeepEdit App:
+## Performance examples for left atrium and spleen DeepEdit App:
 
 ### Left Atrium App:
 
