@@ -2,11 +2,11 @@ The simplest way to start off creating your own app is to clone a copy of any on
 
 We will be using the [Deepgrow Spleen App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow_spleen) as an example. The ``main.py`` is the easiest to start with.
 
-## Clearing out prior URL's for random weight initialization
-These define the network structure and download a set of pre-trained weights for good initialization for training. They can be disabled by commenting out Line 67:
+## Clear out prior URL's for random weight initialization
+These define the network structure and download a set of pre-trained weights for good initialization for training. They can be disabled by commenting out a similar line as shown below:
 `resources = [(self.data[k]["path"][0], self.data[k]["url"]) for k in self.data.keys()]`
 
-However, we recommend to not disable it as a set of pre-trained weights allows for faster training, quicker convergence and better performance.
+However, we recommend to not disable it has been shown by plenty of prior literature [[1](http://proceedings.mlr.press/v9/erhan10a.html), [2](openaccess.thecvf.com/content_ICCV_2019/html/He_Rethinking_ImageNet_Pre-Training_ICCV_2019_paper.html)] that pre-trained weights allow for faster training, quicker convergence and better performance.
 
 ## DeepGrow specific hyper-parameters
 
@@ -36,3 +36,7 @@ For DeepGrow 2D the batchsize is set to 4. These hyper-parameters can be configu
 
 If there occurs a situation where there is a need of a transform that does not exist in Project MONAI, additional transforms can be introduced [here](https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/deepgrow_spleen/lib/transforms.py).
 
+References:
+[1] Erhan, Dumitru, et al. "Why does unsupervised pre-training help deep learning?." Proceedings of the thirteenth international conference on artificial intelligence and statistics. JMLR Workshop and Conference Proceedings, 2010.
+
+[2] He, Kaiming, Ross Girshick, and Piotr Dollár. "Rethinking imagenet pre-training." Proceedings of the IEEE/CVF International Conference on Computer Vision. 2019.
