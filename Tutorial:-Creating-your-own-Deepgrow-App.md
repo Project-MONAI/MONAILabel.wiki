@@ -11,14 +11,13 @@ However, we recommend to not disable it has been shown by plenty of prior litera
 ## DeepGrow specific hyper-parameters
 
 ### Model Input Size 
-Both the models Deepgrow 2D & 3D have a specific input model size. For CT, Deepgrow 2D is not known have any effects with the model input size yet if the user wants they can modify it as per their need on Line 57. 
+Both the models Deepgrow 2D & 3D have a specific input model size. For CT, Deepgrow 2D is not known have any effects with the model input size yet if the user wants they can modify it as per their need. `model_size` can be verified for this purpose
 
-For Deepgrow 3D a similar modification can be made at Line 45: `model_size=(128, 192, 192)`. The performance of Deepgrow 3D can moderately depend upon the input size, a smaller size is viable for smaller organs and a larger size for bigger organs such as Liver etc.
-
+For Deepgrow 3D a similar modification can be made: `model_size=(128, 192, 192)`. The performance of Deepgrow 3D can moderately depend upon the input size, a smaller size is viable for smaller organs and a larger size for bigger organs such as Liver etc.
 
 ### Number of Clicks/Guidance points
 
-Deepgrow specific hyper-parameters can be found at Lines 110 and 111:
+Deepgrow specific hyper-parameters are:
 `max_train_interactions=15,
 max_val_interactions=20,`
 
