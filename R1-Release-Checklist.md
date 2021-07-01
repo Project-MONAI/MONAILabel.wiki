@@ -1,5 +1,5 @@
 * [ ] Update wiki pages
-  * [ ] HOME page to provide intuitive overview of the project
+  * [X] HOME page to provide intuitive overview of the project
   * [ ] FAQs
     * [ ] How to have a fixed validation split while conducting experiments? (_Done by Vish_)
   * [ ] Update overview page with additional high-level details of the MONAI Label project
