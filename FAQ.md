@@ -1,4 +1,8 @@
-- **What is a MONAILabel App?**
+## FAQ Summary
+- [What is a MONAILabel App?](#what-is-a-monailabel-app)
+
+
+#### **What is a MONAILabel App?**
 
 It is a software application that developers designed to run on the MONAILabel server. It is where researchers or developers define their own pipeline to facilitate the image annotation process. They can use the provided Slicer MONAI Label plugin or customize their own to process inputs and outputs sent to the App. An example of this is DeepEdit, which uses clicks provided by the user/clinician to facilitate the image annotation.
 
