@@ -8,6 +8,7 @@
     * [ ] What is "Infer"?
     * [ ] What is "Train"?
     * [ ] What is "Active Learning"? (_Done by Vish_)
+  * [ ] Introduction of MONAI Server Endpoints
 * [ ] MONAI Label Core Applications
   * [ ] What is DeepGrow? (+Use Cases) (_Done by Vish_)
   * [ ] What is DeepEdit? (+Use Cases)
