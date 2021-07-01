@@ -1,11 +1,11 @@
 ## FAQ Summary
-- [What is a MONAILabel App?](whatis)
-- [What is the difference between DeepGrow and DeepEdit](difference)
-- [Does MONAILabel work for multiple labels?](multiple-labels)
-- [Which image modalities MONAI Label supports?](modalities)
-- [What is the difference between MONAILabel and NVIDIA Clara AI-Assisted Annotation (AIAA) tool?](aiaa)
-- [Can I use other libraries different from MONAI to create a MONAILabel App?](libraries)
-- [Does MONAILabel support other inputs such as ROI, Line, or closed curves from Slicer?](alternative-annotation)
+- [What is a MONAILabel App?](#whatis)
+- [What is the difference between DeepGrow and DeepEdit](#difference)
+- [Does MONAILabel work for multiple labels?](#multiple-labels)
+- [Which image modalities MONAI Label supports?](#modalities)
+- [What is the difference between MONAILabel and NVIDIA Clara AI-Assisted Annotation (AIAA) tool?](#aiaa)
+- [Can I use other libraries different from MONAI to create a MONAILabel App?](#libraries)
+- [Does MONAILabel support other inputs such as ROI, Line, or closed curves from Slicer?](#alternative-annotation)
 
 #### **What is a MONAILabel App?** <a id="whatis"></a>
 
