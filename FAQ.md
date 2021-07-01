@@ -1,6 +1,6 @@
 ## FAQ Summary
-- [What is a MONAILabel App?](#whatis)
-- [What is the difference between DeepGrow and DeepEdit](difference)
+- [What is a MONAILabel App?]()
+- [What is the difference between DeepGrow and DeepEdit]()
 - [Does MONAILabel work for multiple labels?]()
 - [Which image modalities MONAI Label supports?]()
 - [What is the difference between MONAILabel and NVIDIA Clara AI-Assisted Annotation (AIAA) tool?]()
