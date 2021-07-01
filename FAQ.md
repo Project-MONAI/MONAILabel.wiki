@@ -3,6 +3,7 @@
 - [What is the difference between DeepGrow and DeepEdit](#difference)
 - [Does MONAILabel work for multiple labels?](#multiple-labels)
 - [Which image modalities MONAI Label supports?](#modalities)
+- [Does MONAILabel support multimodality images?](#multimodality)
 - [What is the difference between MONAILabel and NVIDIA Clara AI-Assisted Annotation (AIAA) tool?](#aiaa)
 - [Can I use other libraries different from MONAI to create a MONAILabel App?](#libraries)
 - [Does MONAILabel support other inputs such as ROI, Line, or closed curves from Slicer?](#alternative-annotation)
@@ -26,11 +27,11 @@ The provided MONAI Label Apps in version 0.1 were developed to work on single-la
 
 Users can develop MONAI Label Apps for any modality they want. Version 0.1 of MONAI Label made Apps available to work on CT and MR images. 
 
-#### **Does MONAILabel support multimodality images?** <a id="aiaa"></a>
+#### **Does MONAILabel support multimodality images?** <a id="multimodality"></a>
 
 Yes, but this depends more on the viewer than the MONAI Label Apps. Users can easily create Apps that process multimodality images. 
 
-#### **What is the difference between MONAILabel and NVIDIA Clara AI-Assisted Annotation (AIAA) tool?** 
+#### **What is the difference between MONAILabel and NVIDIA Clara AI-Assisted Annotation (AIAA) tool?** <a id="aiaa"></a>
 
 For now, MONAI label is targeted for a single researchers/clinician user with a workstation. Whereas NVIDIA Clara AIAA can scale for multiple annotators being served from the same Annotation server using different clients. Another main difference is that MONAI Label allows the user to create App to train and test their own pipeline. NVIDIA Clara AIAA was mainly developed to perform inference.
 
