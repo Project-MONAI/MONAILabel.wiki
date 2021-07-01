@@ -13,7 +13,7 @@ DeepEdit is an algorithm that combines the power of two models in one single arc
 
 ## Performance examples for left atrium and spleen DeepEdit App:
 
-### Left Atrium App:
+### [Left Atrium App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit_left_atrium):
 
 Assumptions/conditions made to create this plot:
 
