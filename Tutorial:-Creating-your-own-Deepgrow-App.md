@@ -27,7 +27,7 @@ The training process of Deepgrow is dependent upon the number of clicks or posit
 
 DeepGrow 3D is quite memory intensive and we do not recommend increasing your batch size to more than 1, if you do not have a GPU with greater than 12GB of memory.
 
-For DeepGrow 2D the batchsize is set to 4. These hyper-parameters can be configured at Lines 123-124.
+For DeepGrow 2D the batchsize is set to 4. 
 
 ## Bring your Additional Components
 
