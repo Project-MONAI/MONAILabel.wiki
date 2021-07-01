@@ -14,7 +14,7 @@ MONAI Label is composed of the following key components:
 
 # Viewer
 
-## 3D Slicer (Slicer)
+## 3DSlicer
 
 It is a free and open-source software package for medical image analysis and scientific visualization. Slicer is extensible, with powerful plug-in capabilities for adding algorithms and applications. Some of the features included in Slicer are multi-organ, support for multi-modality imaging (MRI, CT, US, nuclear medicine, and microscopy), and bidirectional interface for devices.
 
