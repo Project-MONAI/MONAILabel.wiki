@@ -5,11 +5,9 @@ The Training process of a DeepGrow model is different compared to traditional de
 
 ![image](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/deepgrow_2d_workflow.png)
 
-DeepGrow as a model can generalize to multiple imaging modalities such Magnetic Resonance Imaging, Computed Tomography etc. 
-
-It can also be adapted as an application in the MONAI Label framework. Here the user can directly leverage simultaneous training of the Deepgrow in the background and utilize it at the same time to annotate more samples to add to the training data pool.
-
-**Please note:** Deepgrow training for both 2D & 3D is done on pairs of image & binary label mask data
+MONAI Label employs DeepGrow for the annotation of MR (magnetic resonance) and CT (computed tomography) images.
+- [DeepGrow Spleen Annotation for CT Images](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow_spleen)
+- [DeepGrow Left Atrium Annotation for MR Images](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow_left_atrium)
 
 References:
 
