@@ -3,7 +3,7 @@ DeepGrow is an interactive segmentation model where the user guides the segmenta
 
 The Training process of a DeepGrow model is different compared to traditional deep learning segmentation due to a simulation process of positive and negative guidance (clicks) involved in the training process. The positive and negative guidance maps are based on the false negatives and false positives which are dependent on the predictions. Both DeepGrow 2D & 3D allow the user to annotate only one label at a time. DeepGrow 2D allows the user to annotate the image one slice at a time, whereas DeepGrow 3D can annotate whole volumes.
 
-![image](https://drive.google.com/uc?export=view&id=1AHahOhifp1NZZhqiJRL8ALqFdwLhmcoN)
+![image](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/deepgrow_2d_workflow.png)
 
 DeepGrow as a model can generalize to multiple imaging modalities such Magnetic Resonance Imaging, Computed Tomography etc. 
 
