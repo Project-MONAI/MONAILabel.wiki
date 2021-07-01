@@ -18,10 +18,6 @@ MONAI Label is composed of the following key components:
 
 It is a free and open-source software package for medical image analysis and scientific visualization. Slicer is extensible, with powerful plug-in capabilities for adding algorithms and applications. Some of the features included in Slicer are multi-organ, support for multi-modality imaging (MRI, CT, US, nuclear medicine, and microscopy), and bidirectional interface for devices.
 
-## Open Health Imaging Foundation (OHIF) viewer
-
-It is an open-source and web-based medical image viewer. OHIF viewer supports DicomWeb and offers support for mapping to any proprietary and open-source API format. It supports viewing, annotating, and reporting on DICOM images in 2D (slices) and 3D (volumes). 
-
 
 # Viewer client
 
