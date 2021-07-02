@@ -17,7 +17,7 @@ MONAI-label has mainly three use cases:
 
 ![Pretrained DeepGrow Spleen available](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/deepgrow_spleen_testing.png)
 
-- **DeepEdit App-Based Use Case Performance**
+- ## **DeepEdit App-Based Use Case Performance**
 
 [Left Atrium App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit_left_atrium):
 
