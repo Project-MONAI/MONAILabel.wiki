@@ -1,4 +1,4 @@
-DeepEdit is an algorithm that combines the power of two models in one single architecture. It allows the user to perform inference, as a standard segmentation method, and also to interactively segment part of an image using clicks ([Sakinis et al.])(https://arxiv.org/abs/1903.08205). DeepEdit aims to facilitate the user experience and to facilitate the development of new active learning techniques. 
+DeepEdit is an algorithm that combines the power of two models in one single architecture. It allows the user to perform inference, as a standard segmentation method, and also to interactively segment part of an image using clicks ([Sakinis et al.](https://arxiv.org/abs/1903.08205)). DeepEdit aims to facilitate the user experience and to facilitate the development of new active learning techniques. 
 
 ### Training schema:
 
