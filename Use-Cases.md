@@ -19,7 +19,7 @@ MONAI-label has mainly three use cases:
 
 - **DeepEdit App-Based Use Case Performance**
 
-### [Left Atrium App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit_left_atrium):
+[Left Atrium App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit_left_atrium):
 
 Assumptions/conditions made to create this plot:
 
@@ -29,7 +29,7 @@ Assumptions/conditions made to create this plot:
 
 ![DeepEdit - Left Atrium](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/validation_left_atrium.png)
 
-### [Spleen App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit_spleen):
+[Spleen App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit_spleen):
 
 Assumptions/conditions made to create this plot:
 
