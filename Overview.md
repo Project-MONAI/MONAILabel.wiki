@@ -4,7 +4,7 @@ The MONAI Label is a server-client system that facilitates interactive medical i
 
 MONAI Label is composed of the following key components: 
 
-- MONAI Label Server
+- [MONAI Label Server](https://github.com/Project-MONAI/MONAILabel/tree/main/monailabel/endpoints)
 - [MONAI Label Sample Apps](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps)
   - [DeepGrow](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/generic_deepgrow)
   - [DeepEdit](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/generic_deepedit)
