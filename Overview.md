@@ -5,33 +5,22 @@ The MONAI Label is a server-client system that facilitates interactive medical i
 MONAI Label is composed of the following key components: 
 
 - MONAI Label Server
-- MONAI Label Sample Apps
-  - DeepGrow
-  - DeepEdit
-  - UNet
+- [MONAI Label Sample Apps](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps)
+  - [DeepGrow](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/generic_deepgrow)
+  - [DeepEdit](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/generic_deepedit)
+  - [Automatic Segmentation (UNet)](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/generic_segmentation)
 - MONAI Label Sample Datasets
 - 3DSlicer Viewer
 
-# Viewer
+## 3DSlicer Viewer
 
-## 3DSlicer
+This Slicer module handles calls/events created by the user interaction and MONAI Label server 
 
-It is a free and open-source software package for medical image analysis and scientific visualization. Slicer is extensible, with powerful plug-in capabilities for adding algorithms and applications. Some of the features included in Slicer are multi-organ, support for multi-modality imaging (MRI, CT, US, nuclear medicine, and microscopy), and bidirectional interface for devices.
+## MONAI Label Server
 
+The MONAI Label server allows/serves the integration of functionalities: active learning techniques, DeepEdit, DeepGrow, etc. It also has a REST API that allows communication between the MONAI Label client and the server itself. 
 
-# Viewer client
-
-This component handles calls/events created by the viewer and/or the available algorithms in the MONAI Label engine. 
-
-# MONAI Label engine
-
-The MONAI Label engine is a component that integrates all MONAI Label functionalities (active learning techniques, DeepEdit, DeepGrow, etc). It also has a REST API that allows communication between the MONAI OHIF client and the engine itself. 
-
-# Algorithms
-
-Available algorithms are DeepEdit, DeepGrow, U-Nets, and different active learning techniques
-
-# MONAILabel Apps
+## MONAILabel Apps
 
 Sample apps included with MONAI Label currently are the following.
 * Left-ventricle semantic segmentation in the heart using both DeepEdit an DeepGrow.
