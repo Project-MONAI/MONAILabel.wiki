@@ -21,7 +21,7 @@ The below table shows how the annotation time at the user's end can be reduced a
 
 ## **DeepEdit App-Based Use Case**
 
-[Left Atrium App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit_left_atrium):
+### [Left Atrium App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit_left_atrium)
 
 The following analysis shows how the annotation time can be significantly reduced when using MONAI Label Apps based on DeepEdit paradigm. The assumptions/conditions made on this analysis are:
 
@@ -31,7 +31,7 @@ The following analysis shows how the annotation time can be significantly reduce
 
 ![DeepEdit - Left Atrium](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/validation_left_atrium.png)
 
-[Spleen App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit_spleen):
+### [Spleen App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit_spleen)
 
 Assumptions/conditions made on this analysis are:
 
