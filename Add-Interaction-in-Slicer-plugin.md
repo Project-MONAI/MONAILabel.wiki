@@ -1,0 +1,1 @@
+Users can modify or create a more dynamic Slicer plugin so it works for their own App. Additions such as scribbles, ROIS or close curves can be sent to the server.
