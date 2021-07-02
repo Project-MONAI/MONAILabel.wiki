@@ -1,0 +1,1 @@
+This MONAI Label App is based on a non-interactive model such as the standard UNet
