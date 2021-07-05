@@ -1,4 +1,4 @@
-
+In order to create a multiple label segmentation App, users can start by cloning [heart ventricle segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_whole_heart) App. Then, change in both the YAMl file and the infer file the name number and label names. Subsequently, change the ROI size, spacing, number of labels in the [train_post_processing](https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/segmentation_whole_heart/lib/train.py#L61) method.
 
 
 ## Troubleshooting:
