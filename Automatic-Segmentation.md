@@ -1,10 +1,14 @@
 This MONAI Label App is based on a non-interactive model such as the standard UNet architecture or any other architecture the researcher wants to use. This App follows the same structure as the DeepGrow and DeepEdit Apps. The most important difference between this type of Apps and the interactive one is that it doesn't simulate clicks representing the foreground and background.
 
-## Starting From Your Own Dataset
+## Single Label Automatic Segmentation
 
-Currently, MONAI Label supports nifty files (compressed and uncompressed) with a single modality for segmentation. As with all the Apps, the user has two options to organise the dataset: (1) upload images and labels through the Slicer module, or (2) organising the dataset on the server side. For the latter, the researcher should make sure the folder contains the images and a subfolder called **labels** containing the labels with a prefix **label_final_** (i.e. label_final_IMAGENAME.nii.gz)
+In order to create a single label segmentation App, users can start by cloning [heart ventricle segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_whole_heart) App. Then, change in both the YAML file and the infer file the label names. Subsequently, change the ROI size, spacing, number of labels in the [train_post_processing](https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/segmentation_whole_heart/lib/train.py#L61) method if necessary. 
 
-# Multiple labels Automatic Segmentation
+### Starting From Your Own Dataset
+
+Currently, MONAI Label supports nifty files (compressed and uncompressed) with a single modality for segmentation. As with all the Apps, the user has two options to organise the dataset: (1) upload images and labels through the Slicer module, or (2) organising the dataset on the server-side. For the latter, the researcher should make sure the folder contains the images and a subfolder called **labels** containing the labels with a prefix **label_final_** (i.e. label_final_IMAGENAME.nii.gz)
+
+## Multiple labels Automatic Segmentation
 
 In order to create a multiple label segmentation App, users can start by cloning [heart ventricle segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_whole_heart) App. Then, change in both the YAML file and the infer file the label names. Subsequently, change the ROI size, spacing, number of labels in the [train_post_processing](https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/segmentation_whole_heart/lib/train.py#L61) method if necessary. 
 
