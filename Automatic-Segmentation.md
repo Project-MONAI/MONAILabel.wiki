@@ -1,5 +1,9 @@
 This MONAI Label App is based on a non-interactive model such as the standard UNet architecture. It has the same structure as the DeepGrow and DeepEdit. The most important difference between this type of Apps and the interactive ones is that it doesn't simulate clicks
 
+## Data preparation
+
+
+
 
 # Multiple label Segmentation
 
