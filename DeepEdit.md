@@ -8,4 +8,6 @@ The training process of a DeepEdit App involves a combination of simulated click
 
 ### Inference schema:
 
+As mentioned before, DeepEdit combined the power of a standard and an interactive segmentation algorithm in one single model. In the following schema, it is possible to see the two types of inputs this model can process: Standard segmentation (foreground and background points are zero) and interactive segmentation where the foreground and background points are represented in tensors.
+
 ![DeepEdit Schema for Testing](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/DeepEdit_testing.png)
