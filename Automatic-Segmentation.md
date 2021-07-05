@@ -2,7 +2,7 @@ This MONAI Label App is based on a non-interactive model such as the standard UN
 
 ## Single Label Automatic Segmentation
 
-In order to create a single label segmentation App, users can start by cloning [heart ventricle segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_whole_heart) App. Then, change in both the YAML file and the infer file the label names. Subsequently, change the ROI size, spacing, number of labels in the [train_post_processing](https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/segmentation_whole_heart/lib/train.py#L61) method if necessary. 
+In order to create a single label segmentation App, users can start by cloning [generic segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/generic_segmentation) App. Then, change the ROI size, image spacing, and other transforms in the [train_post_processing](https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/segmentation_whole_heart/lib/train.py#L61) method if necessary. Otherwise, just organise the dataset as explained next.
 
 ### Starting From Your Own Dataset
 
