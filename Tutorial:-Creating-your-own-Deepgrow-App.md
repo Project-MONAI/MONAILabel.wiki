@@ -6,7 +6,7 @@ We will be using the [Deepgrow Spleen App](https://github.com/Project-MONAI/MONA
 These define the network structure and download a set of pre-trained weights for good initialization for training. They can be disabled by commenting out a similar line as shown below:
 `resources = [(self.data[k]["path"][0], self.data[k]["url"]) for k in self.data.keys()]`
 
-However, we recommend to not disable it has been shown by plenty of prior literature [[1](http://proceedings.mlr.press/v9/erhan10a.html), [2](openaccess.thecvf.com/content_ICCV_2019/html/He_Rethinking_ImageNet_Pre-Training_ICCV_2019_paper.html)] that pre-trained weights allow for faster training, quicker convergence and better performance.
+However, we recommend to not disable it has been shown by plenty of prior literature [[1](http://proceedings.mlr.press/v9/erhan10a.html), [2](https://openaccess.thecvf.com/content_ICCV_2019/html/He_Rethinking_ImageNet_Pre-Training_ICCV_2019_paper.html)] that pre-trained weights allow for faster training, quicker convergence and better performance.
 
 ## DeepGrow specific hyper-parameters
 
