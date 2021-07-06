@@ -17,7 +17,7 @@ It is a software application that developers designed to run on the MONAI Label 
 
 **DeepGrow** is a click-based interactive segmentation model, where the user can guide the segmentation with positive and negative clicks. The positive clicks are intended to guide the segmentation towards the region of interest while the negative clicks are used for neglecting the background (Sakinis, T., "[Interactive segmentation of medical images through fully convolutional neural networks](https://arxiv.org/abs/1903.08205)", <i>arXiv e-prints</i>, 2019).
 
-**DeepEdit** combines the power of this interactive model with a standard segmentation algorithm that only uses the only images to segment the organ of interest. This means DeepEdit allows the user to do both interactive and standard segmentation.
+**DeepEdit** is an algorithm that combines the power of DeepGrow (interactive model) model with a standard segmentation model that only uses the only images to segment the region of interest. This means DeepEdit allows the user to do both interactive and standard segmentation.
 
 
 #### **Does MONAILabel work for multiple labels?** <a id="multiple-labels"></a>
