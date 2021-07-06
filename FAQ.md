@@ -22,7 +22,7 @@ It is a software application that developers designed to run on the MONAI Label 
 
 #### **Does MONAILabel work for multiple labels?** <a id="multiple-labels"></a>
 
-Yes, MONAI Label support multiple label segmentation algorithms (Please see [heart ventricles App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_heart_ventricles)). The designed endpoints allow the user to create dynamic UI to interact with their own App. However, available interactive paradigms such as the DeepGrow and DeepEdit currently work on single-label annotation.
+Yes, MONAI Label supports multiple label segmentation algorithms (Please see [heart ventricles App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_heart_ventricles)). The designed endpoints allow the user to create dynamic UI to interact with their own App. However, available interactive paradigms, such as DeepGrow and DeepEdit, currently work on single-label annotation.
 
 #### **Which image modalities MONAI Label supports?** <a id="modalities"></a>
 
@@ -30,20 +30,20 @@ Users can develop MONAI Label Apps for any modality they want. Version 0.1 of MO
 
 #### **Does MONAILabel support multimodality images?** <a id="multimodality"></a>
 
-Yes, but this depends more on the viewer than the MONAI Label Apps. Users can easily create Apps that process multimodality images. 
+Yes, but this depends more on the UI (viewer) than the MONAI Label Apps themselves. Users can easily create Apps that process multimodality images, but the issue is to find the right viewer that visualizes multimodality images. 
 
-#### **What is the difference between MONAILabel and NVIDIA Clara AI-Assisted Annotation (AIAA) tool?** <a id="aiaa"></a>
+#### **What is the difference between MONAI Label and NVIDIA Clara AI-Assisted Annotation (AIAA) tool?** <a id="aiaa"></a>
 
-For now, MONAI label is targeted for a single researchers/clinician user with a workstation. Whereas NVIDIA Clara AIAA can scale for multiple annotators being served from the same Annotation server using different clients. Another main difference is that MONAI Label allows the user to create App to train and test their own pipeline. NVIDIA Clara AIAA was mainly developed to perform inference.
+The main difference is that MONAI Label allows the user to create Apps to train and test their own model or workflow. NVIDIA Clara AIAA was mainly developed to perform inference. Another difference is that MONAI label is targeted at a single researchers/clinician user with a workstation. Whereas NVIDIA Clara AIAA can scale for multiple annotators being served from the same Annotation server using different clients. 
 
 #### **Can I use other libraries different from MONAI to create a MONAILabel App?** <a id="libraries"></a>
 
-Yes, users can use any library they like. However, MONAI Label team recommends the use of MONAI as the primary library to create AI models. 
+Yes, researchers can use any library they like. However, MONAI Label team encourage the use of MONAI as the primary library to create AI models. 
 
 
-#### **Does MONAILabel support other inputs such as ROI, Line, or closed curves from Slicer?** <a id="alternative-annotation"></a>
+#### **Does MONAI Label support other inputs such as ROI, Line, or closed curves from Slicer?** <a id="alternative-annotation"></a>
 
-Yes, users can send to the server any file their App uses as input. It can be points, segmentations, ROIs, etc. To do this, users can start from the current Slicer module and create their custom Slicer module that communicates with a MONAI Label App.
+Yes, users can send to the server any file their App uses as input. It can be points, segmentation nodes, ROIs, etc. To do this, users can start from the current Slicer module and create their custom Slicer module that communicates with a MONAI Label App. See how to create more [dynamic Slicer plugins](https://github.com/Project-MONAI/MONAILabel/wiki/Add-New-Interaction-in-Slicer-plugin) page
 
 #### **How to create a fixed validation split while training and updating models?** <a id="fixedsplit"></a>
 
