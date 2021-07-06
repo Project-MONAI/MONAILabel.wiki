@@ -9,6 +9,8 @@ MONAI Label employs DeepGrow for the annotation of MR (magnetic resonance) and C
 - [DeepGrow Spleen Annotation for CT Images](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow_spleen)
 - [DeepGrow Left Atrium Annotation for MR Images](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow_left_atrium)
 
+Hint: For DeepGrow Apps, points in the Slicer plugin should be provided in the Axial view of the image.
+
 References:
 
 [1] Sakinis, Tomas, et al. "Interactive segmentation of medical images through fully convolutional neural networks." arXiv preprint arXiv:1903.08205 (2019).
