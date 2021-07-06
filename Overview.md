@@ -12,18 +12,22 @@ MONAI Label is composed of the following key components:
 - MONAI Label Sample Datasets
 - 3DSlicer Viewer
 
-## 3DSlicer Viewer
-
-This Slicer module handles calls/events created by the user interaction and MONAI Label server. Current version supports click interaction and allows the user to upload images and labels. Additional interactions such as closed curves, ROI or any other are supported by the MONAI Label server. A researcher can modify this plugin to make it more dynamic or customised to their MONAI Label Apps.
-
 ## MONAI Label Server
 
 The MONAI Label server allows/serves the integration of functionalities: active learning techniques, [DeepEdit](https://github.com/Project-MONAI/MONAILabel/wiki/DeepEdit), [DeepGrow](https://github.com/Project-MONAI/MONAILabel/wiki/DeepGrow), etc. It has a [REST API](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/MONAILabel_API.png) that allows communication between the MONAI Label server and the client (i.e. Slicer plugin, OHIF plugin, etc). 
 
-## MONAI Label Apps
+## MONAI Label Sample Apps
 
 The currently available [sample apps in MONAI Label](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps) are the following.
 * Left-atrium semantic segmentation in the heart using both DeepEdit and DeepGrow.
 * Spleen semantic segmentation using both DeepEdit and DeepGrow.
 * Lung and vertebra segmentation on CT images using DeepEdit
 * Multiple label segmentation (i.e. [heart ventricles segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_heart_ventricles) and [liver and tumor](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_liver_and_tumor))
+
+## MONAI Label Sample Datasets
+
+Among other datasets, MONAI Label uses the [Medical Segmentation Decathlon](http://medicaldecathlon.com/) datasets to showcase how easy is to create MONAI Label Apps using the three different paradigms: DeepGrow, DeepEdit and automatic segmentation
+
+## 3DSlicer Viewer
+
+This Slicer module handles calls/events created by the user interaction and MONAI Label server. Current version supports click interaction and allows the user to upload images and labels. Additional interactions such as closed curves, ROI or any other are supported by the MONAI Label server. A researcher can modify this plugin to make it more dynamic or customised to their MONAI Label Apps.
