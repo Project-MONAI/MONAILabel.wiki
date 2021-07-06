@@ -23,6 +23,7 @@ The MONAI Label server allows/serves the integration of functionalities: active 
 ## MONAI Label Apps
 
 The currently available [sample apps in MONAI Label](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps) are the following.
-* Left-ventricle semantic segmentation in the heart using both DeepEdit an DeepGrow.
+* Left-atrium semantic segmentation in the heart using both DeepEdit and DeepGrow.
 * Spleen semantic segmentation using both DeepEdit and DeepGrow.
-* Mutiple label segmentation (i.e. [heart ventricle segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_heart_ventricles))
+* Lung and vertebra segmentation on CT images using DeepEdit
+* Multiple label segmentation (i.e. [heart ventricle segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_heart_ventricles) and [liver and tumor](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_liver_and_tumor))
