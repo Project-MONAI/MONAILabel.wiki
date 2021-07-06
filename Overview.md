@@ -14,7 +14,7 @@ MONAI Label is composed of the following key components:
 
 ## 3DSlicer Viewer
 
-This Slicer module handles calls/events created by the user interaction and MONAI Label server 
+This Slicer module handles calls/events created by the user interaction and MONAI Label server. Current version supports click interaction and allows the user to upload images and labels. Additional interactions such as closed curves, ROI or any other are supported by the MONAI Label server. A researcher can modify this plugin to make it more dynamic or customised to their MONAI Label Apps.
 
 ## MONAI Label Server
 
