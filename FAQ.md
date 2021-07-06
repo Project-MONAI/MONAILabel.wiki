@@ -3,6 +3,7 @@
 - [What is the difference between DeepGrow and DeepEdit](#difference)
 - [Does MONAILabel work for multiple labels?](#multiple-labels)
 - [Which image modalities MONAI Label supports?](#modalities)
+- [Where should I have the dataset? in the server or client-side?](#dataset)
 - [Does MONAILabel support multimodality images?](#multimodality)
 - [What is the difference between MONAILabel and NVIDIA Clara AI-Assisted Annotation (AIAA) tool?](#aiaa)
 - [Can I use other libraries different from MONAI to create a MONAILabel App?](#libraries)
@@ -20,7 +21,7 @@ It is a software application that developers designed to run on the MONAI Label 
 **DeepEdit** is an algorithm that combines the power of DeepGrow (interactive model) model with a standard segmentation model that only uses the only images to segment the region of interest. This means DeepEdit allows the user to do both interactive and standard segmentation.
 
 
-#### **Does MONAILabel work for multiple labels?** <a id="multiple-labels"></a>
+#### **Does MONAI Label work for multiple labels?** <a id="multiple-labels"></a>
 
 Yes, MONAI Label supports multiple label segmentation algorithms (Please see [heart ventricles App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_heart_ventricles)). The designed endpoints allow the user to create dynamic UI to interact with their own App. However, available interactive paradigms, such as DeepGrow and DeepEdit, currently work on single-label annotation.
 
@@ -28,7 +29,11 @@ Yes, MONAI Label supports multiple label segmentation algorithms (Please see [he
 
 Users can develop MONAI Label Apps for any modality they want. Version 0.1 of MONAI Label made Apps available to work on CT and MR images. There is also a use case showing how MONAI Label works on ultrasound images ([Link 1](https://github.com/Project-MONAI/MONAILabel/issues/154) and [Link 2](https://github.com/JolleyLabCHOP/DeepHeart)). 
 
-#### **Does MONAILabel support multimodality images?** <a id="multimodality"></a>
+#### **Where should I have the dataset? in the server or client-side?** <a id="dataset"></a>
+
+Users can use MONAI Label having their dataset on either side: the server or the client. Currently, the Slicer plugin allows users to upload both images and manual labels to the server. If the dataset is in the server, researchers should locate the labels in a subfolder called "labels" and rename the labels using the prefix "label_final_" + image name (i.e. label_final_IMAGENAME.nii.gz)
+
+#### **Does MONAI Label support multimodality images?** <a id="multimodality"></a>
 
 Yes, but this depends more on the UI (viewer) than the MONAI Label Apps themselves. Users can easily create Apps that process multimodality images, but the issue is to find the right viewer that visualizes multimodality images. 
 
