@@ -26,4 +26,4 @@ The currently available [sample apps in MONAI Label](https://github.com/Project-
 * Left-atrium semantic segmentation in the heart using both DeepEdit and DeepGrow.
 * Spleen semantic segmentation using both DeepEdit and DeepGrow.
 * Lung and vertebra segmentation on CT images using DeepEdit
-* Multiple label segmentation (i.e. [heart ventricle segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_heart_ventricles) and [liver and tumor](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_liver_and_tumor))
+* Multiple label segmentation (i.e. [heart ventricles segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_heart_ventricles) and [liver and tumor](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_liver_and_tumor))
