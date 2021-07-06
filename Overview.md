@@ -18,7 +18,7 @@ This Slicer module handles calls/events created by the user interaction and MONA
 
 ## MONAI Label Server
 
-The MONAI Label server allows/serves the integration of functionalities: active learning techniques, DeepEdit, DeepGrow, etc. It has a [REST API](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/MONAILabel_API.png) that allows communication between the MONAI Label server and the client (i.e. Slicer plugin, OHIF plugin, etc). 
+The MONAI Label server allows/serves the integration of functionalities: active learning techniques, [DeepEdit](https://github.com/Project-MONAI/MONAILabel/wiki/DeepEdit), [DeepGrow](https://github.com/Project-MONAI/MONAILabel/wiki/DeepGrow), etc. It has a [REST API](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/MONAILabel_API.png) that allows communication between the MONAI Label server and the client (i.e. Slicer plugin, OHIF plugin, etc). 
 
 ## MONAI Label Apps
 
