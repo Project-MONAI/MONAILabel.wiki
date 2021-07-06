@@ -22,11 +22,11 @@ It is a software application that developers designed to run on the MONAI Label 
 
 #### **Does MONAILabel work for multiple labels?** <a id="multiple-labels"></a>
 
-The provided MONAI Label Apps in version 0.1 were developed to work on single-label annotation. However, MONAI Label can easily support Apps that work for multiple label annotation.
+Yes, MONAI Label support multiple label segmentation algorithms (Please see [heart ventricles App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_heart_ventricles)). The designed endpoints allow the user to create dynamic UI to interact with their own App. However, available interactive paradigms such as the DeepGrow and DeepEdit currently work on single-label annotation.
 
 #### **Which image modalities MONAI Label supports?** <a id="modalities"></a>
 
-Users can develop MONAI Label Apps for any modality they want. Version 0.1 of MONAI Label made Apps available to work on CT and MR images. 
+Users can develop MONAI Label Apps for any modality they want. Version 0.1 of MONAI Label made Apps available to work on CT and MR images. There is also a use case showing how MONAI Label works on ultrasound images ([Link 1](https://github.com/Project-MONAI/MONAILabel/issues/154) and [Link 2](https://github.com/JolleyLabCHOP/DeepHeart)). 
 
 #### **Does MONAILabel support multimodality images?** <a id="multimodality"></a>
 
