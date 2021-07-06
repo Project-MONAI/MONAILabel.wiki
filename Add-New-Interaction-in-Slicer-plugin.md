@@ -2,13 +2,12 @@ MONAI Label endpoints (server) support any interaction from viewers, plugins or 
 
 ![image](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/new_interaction.png)
 
-
-Endpoints in MONAI Label are designed to receive and send binary files, CSV files, masks, etc. This allows users to create their own interactions from the client and App. The following image shows some of the available calls users can utilise for their own case.
+Endpoints in MONAI Label are designed to receive and send binary files, CSV files, masks, MRML nodes etc. This allows users to create their own interactions on the client side. The following image shows some of the available calls that users can utilise for their own cases.
 
 ![API](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/MONAILabel_API.png)
 
-This is an example of how users can make a call to the server:
+This is the current **infer** REST API call:
 
 ![Infer Call](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/infer_API.png)
 
-Please refer to this [issue](https://github.com/Project-MONAI/MONAILabel/issues/154) for more information.
+Please refer to this [issue](https://github.com/Project-MONAI/MONAILabel/issues/154) for a recent use case on creating a new App.
