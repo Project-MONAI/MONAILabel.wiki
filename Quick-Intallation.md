@@ -1,5 +1,8 @@
 ## Installation
-MONAILabel supports following OS with GPU/CUDA enabled.
+
+One of the great things about using MONAI Label is that it is extremely easy to install and configure. With a simple **pip install monailabel** researchers can start using the platform.
+
+If you'd like to go into more technical stuff or you want to contribute to the main project, please follow the next installation process:
 
 ### Ubuntu
 ```bash
@@ -31,7 +34,7 @@ Make sure you have python 3.x version environment with PyTorch + CUDA installed.
 - `pip install torch==1.8.1+cu111 torchvision==0.9.1+cu111 torchaudio===0.8.1 -f https://download.pytorch.org/whl/torch_stable.html`
 - `python -c "import torch; print(torch.cuda.is_available())"`
 
-#### MONAILabel
+#### MONAI Label
 
 ```bash
   pip install git+https://github.com/Project-MONAI/MONAILabel#egg=monailabel
@@ -49,9 +52,9 @@ Make sure you have python 3.x version environment with PyTorch + CUDA installed.
   monailabel start_server --app C:\Workspace\Apps\deepedit_left_atrium --studies C:\Workspace\Datasets\Task02_Heart\imagesTr
 ```
 
-> Once you start the MONAILabel Server, by default it will be up and serving at http://127.0.0.1:8000/. Open the serving
-  URL in browser. It will provide you the list of Rest APIs available.
+> Once you start the MONAI Label Server, by default it will be up and serving at http://127.0.0.1:8000/. Open the serving
+  URL in the browser. It will provide you with the list of Rest APIs available.
 
 ### 3D Slicer
 
-Refer [3D Slicer plugin](plugins/slicer) for installing and running MONAILabel plugin in 3D Slicer.
+Refer [3D Slicer plugin](plugins/slicer) for installing and running the MONAI Label plugin in 3D Slicer.
