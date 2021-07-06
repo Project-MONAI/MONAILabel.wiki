@@ -7,7 +7,7 @@ MONAI Label App
 - **[Active Learning](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/strategy.py):** Currently, MONAI Label offers all the necessary callbacks needed to implement active learning techniques. However, for version 0.1, MONAI Label Apps used the simplest random sampling technique to fetch the next image. More info can be found in the [Active Learning](https://github.com/Project-MONAI/MONAILabel/wiki/Active-Learning) Section
 
 
-- **[Inference](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/infer.py):** This interface (class) allows the developer to use or define the inference task in the MONAI Label App. 
+- **[Inference](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/infer.py):** This interface (class) allows the developer to use or define the inference task in the MONAI Label App. This means, all the inference transforms, [types of inferrers](https://docs.monai.io/en/latest/inferers.html) (i.e. simple inferrer, sliding window inferrer, etc) and post transforms.
 
 - **[Training](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/tasks/train.py):** This interface (class) allows the developer to use or redefine the training task for their own MONAI Label App
 
