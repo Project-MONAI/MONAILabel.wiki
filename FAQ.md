@@ -1,16 +1,16 @@
 ## FAQ Summary
-- [What is a MONAILabel App?](#whatis)
+- [What is a MONAI Label App?](#whatis)
 - [What is the difference between DeepGrow and DeepEdit](#difference)
-- [Does MONAILabel work for multiple labels?](#multiple-labels)
+- [Does MONAI Label work for multiple labels?](#multiple-labels)
 - [Which image modalities MONAI Label supports?](#modalities)
 - [Where should I have the dataset? in the server or client-side?](#dataset)
-- [Does MONAILabel support multimodality images?](#multimodality)
-- [What is the difference between MONAILabel and NVIDIA Clara AI-Assisted Annotation (AIAA) tool?](#aiaa)
-- [Can I use other libraries different from MONAI to create a MONAILabel App?](#libraries)
-- [Does MONAILabel support other inputs such as ROI, Line, or closed curves from Slicer?](#alternative-annotation)
+- [Does MONAI Label support multimodality images?](#multimodality)
+- [What is the difference between MONAI Label and NVIDIA Clara AI-Assisted Annotation (AIAA) tool?](#aiaa)
+- [Can I use other libraries different from MONAI to create a MONAI Label App?](#libraries)
+- [Does MONAI Label support other inputs such as ROI, Line, or closed curves from Slicer?](#alternative-annotation)
 - [How to create a fixed validation split while training and updating models?](#fixedsplit)
 
-#### **What is a MONAILabel App?** <a id="whatis"></a>
+#### **What is a MONAI Label App?** <a id="whatis"></a>
 
 It is a software application that developers designed to run on the MONAI Label server. It is where researchers or developers define their own pipeline to facilitate the image annotation process. They can use the provided Slicer MONAI Label plugin or customize their own to process inputs and outputs sent to the App. An example of this is [DeepEdit](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/generic_deepedit), which uses clicks provided by the user/clinician to facilitate the image annotation.
 
