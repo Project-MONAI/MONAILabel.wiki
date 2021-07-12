@@ -28,7 +28,7 @@ To start using MONAI Label please visit the [Quick Installation page](https://gi
 
 ## Related links
 * [Website](https://monai.io/)
-* [API documentation](https://monai.readthedocs.io/en/latest/)
+* [API documentation](https://docs.monai.io/projects/label/)
 * [Source code](https://github.com/Project-MONAI/MONAILabel)
 * [Issue tracker](https://github.com/Project-MONAI/MONAILabel/issues)
 * [Wiki](https://github.com/Project-MONAI/MONAILabel/wiki)
