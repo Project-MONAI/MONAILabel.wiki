@@ -2,7 +2,11 @@ This MONAI Label App is based on a non-interactive model such as the standard UN
 
 ## Single Label Automatic Segmentation
 
-In order to create a single label segmentation App, users can start by cloning (**monailabel apps --name generic_segmentation --download --output myApp**) [generic segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/generic_segmentation) App. Then, change the ROI size, image spacing, and other transforms in the [train_post_processing](https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/segmentation_whole_heart/lib/train.py#L61) method if necessary. Otherwise, just organise the dataset as explained next.
+In order to create a single label segmentation App, users can start by running the following command: 
+
+> **monailabel apps --name generic_segmentation --download --output myApp** 
+
+to create a [non-interactive segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/generic_segmentation) App. Then, change the ROI size, image spacing, and other transforms in the [train_post_processing](https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/segmentation_whole_heart/lib/train.py#L61) method if necessary. Otherwise, just organise the dataset as explained next.
 
 ### Starting From Your Own Dataset
 
