@@ -23,7 +23,7 @@ It is a software application that developers designed to run on the MONAI Label 
 
 #### **Does MONAI Label work for multiple labels?** <a id="multiple-labels"></a>
 
-Yes, MONAI Label supports multiple label segmentation algorithms (Please see [heart ventricles App](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_heart_ventricles)). The designed endpoints allow the user to create dynamic UI to interact with their own App. However, available interactive paradigms, such as DeepGrow and DeepEdit, currently work on single-label annotation.
+Yes, MONAI Label supports multiple label segmentation algorithms (Please see [heart ventricles App](https://github.com/diazandr3s/MONAILabel-Apps/tree/main/segmentation_heart_ventricles)). The designed endpoints allow the user to create dynamic UI to interact with their own App. However, available interactive paradigms, such as DeepGrow and DeepEdit, currently work on single-label annotation.
 
 #### **Which image modalities MONAI Label supports?** <a id="modalities"></a>
 
