@@ -21,12 +21,12 @@ The MONAI Label server allows/serves the integration of functionalities: active 
 ## MONAI Label Sample Apps
 
 The currently available [sample apps in MONAI Label](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps) are the following.
-* (DeepEdit)[https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit]
-* (DeepGrow)[https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow]
-* (Left-atrium semantic segmentation in the heart using DeepGrow)[https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow_left_atrium]
-* (Segmentation)[https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation].
-* (Spleen semantic segmentation using vanilla Unet)[https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_spleen]
-* (Left-atrium semantic segmentation in the heart using vanilla UNet)[https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_left_atrium]
+* [DeepEdit](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit)
+* [DeepGrow](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow)
+* [Left-atrium semantic segmentation in the heart using DeepGrow](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow_left_atrium)
+* [Segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation).
+* [Spleen semantic segmentation using vanilla Unet](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_spleen)
+* [Left-atrium semantic segmentation in the heart using vanilla UNet](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_left_atrium)
 
 ## MONAI Label Sample Datasets
 
@@ -38,7 +38,7 @@ This Slicer module handles calls/events created by the user interaction and MONA
 
 ## DICOMweb server support
 
-MONAI Label supports the DICOMweb Standard for web-based medical imaging. DICOMweb is a set of RESTful services that enable users to integrate MONAI Label in their Picture Archiving and Communication System (PACS), (XNAT)[https://wiki.xnat.org/ml], Image Data Commons (IDC)[https://datacommons.cancer.gov/repository/imaging-data-commons] or any other DICOM system. This feature will enable web developers to unlock the power of healthcare images using industry-standard toolsets.
+MONAI Label supports the DICOMweb Standard for web-based medical imaging. DICOMweb is a set of RESTful services that enable users to integrate MONAI Label in their Picture Archiving and Communication System (PACS), [XNAT](https://wiki.xnat.org/ml), Image Data Commons ([IDC](https://datacommons.cancer.gov/repository/imaging-data-commons)) or any other DICOM system. This feature will enable web developers to unlock the power of healthcare images using industry-standard toolsets.
 
 ## Open Health Imaging Foundation (OHIF) Viewer
 
