@@ -11,6 +11,8 @@ MONAI Label is composed of the following key components:
   - [Automatic Segmentation (UNet)](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/generic_segmentation)
 - MONAI Label Sample Datasets
 - 3DSlicer Viewer
+- DICOMweb server support
+- Open Health Imaging Foundation (OHIF) Viewer
 
 ## MONAI Label Server
 
@@ -19,10 +21,12 @@ The MONAI Label server allows/serves the integration of functionalities: active 
 ## MONAI Label Sample Apps
 
 The currently available [sample apps in MONAI Label](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps) are the following.
-* Left-atrium semantic segmentation in the heart using both DeepEdit and DeepGrow.
-* Spleen semantic segmentation using both DeepEdit and DeepGrow.
-* Lung and vertebra segmentation on CT images using DeepEdit
-* Multiple label segmentation (i.e. [heart ventricles segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_heart_ventricles) and [liver and tumor](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_liver_and_tumor))
+* (DeepEdit)[https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit]
+* (DeepGrow)[https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow]
+* (Left-atrium semantic segmentation in the heart using DeepGrow)[https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow_left_atrium]
+* (Segmentation)[https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation].
+* (Spleen semantic segmentation using vanilla Unet)[https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_spleen]
+* (Left-atrium semantic segmentation in the heart using vanilla UNet)[https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_left_atrium]
 
 ## MONAI Label Sample Datasets
 
@@ -31,3 +35,12 @@ Among other datasets, MONAI Label uses the [Medical Segmentation Decathlon](http
 ## 3DSlicer Viewer
 
 This Slicer module handles calls/events created by the user interaction and MONAI Label server. Current version supports click interaction and allows the user to upload images and labels. Additional interactions such as closed curves, ROI or any other are supported by the MONAI Label server. A researcher can modify this plugin to make it more dynamic or customised to their MONAI Label Apps.
+
+## DICOMweb server support
+
+MONAI Label supports the DICOMweb Standard for web-based medical imaging. DICOMweb is a set of RESTful services that enable users to integrate MONAI Label in their Picture Archiving and Communication System (PACS), (XNAT)[https://wiki.xnat.org/ml], Image Data Commons (IDC)[https://datacommons.cancer.gov/repository/imaging-data-commons] or any other DICOM system. This feature will enable web developers to unlock the power of healthcare images using industry-standard toolsets.
+
+## Open Health Imaging Foundation (OHIF) Viewer
+
+The OHIF Viewer is an open-source and web-based viewer. It is based on Cornerstone.js and works out-of-the-box with Image Archives that support DICOMweb. MONAI Label has OHIF embedded and it works with the DICOMweb server support.
+
