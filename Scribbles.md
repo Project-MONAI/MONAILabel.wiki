@@ -1,0 +1,1 @@
+MONAILabel enables user scribbles-based labelling to infer a new segmentation label or refine an existing segmentation label.
