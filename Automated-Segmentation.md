@@ -27,4 +27,5 @@ When modifying your own App, make sure you are properly addressing these points:
 - Is the intensity normalization customised to the task?
 - Should you crop the image? Define the cropping (i.e. foreground cropping, central cropping, etc) if possible for better performance
 - Don't forget to define the inverse transforms method in the infer script
-- Are the label names the same in the YAML file as in the infer script?
+
+Remember that all MONAI Label Apps have access to the heuristic planner. Check Heuristic Planner for more details.
