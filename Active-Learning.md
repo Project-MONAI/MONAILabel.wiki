@@ -10,6 +10,13 @@ Currently, MONAI Label offers two Active Learning strategies that researchers ca
 
 Test time augmentations are a useful feature for computing uncertainty, as well as observing the network's dependency on the applied random transforms. MONAI Label offers TTA as one of the scoring methods. TTA uses transform(s) that are applied to each image. Those transforms should have their corresponding inverse so the image can be returned to the same spatial reference. Then metrics such as the volume variation coefficient (vvc) can be computed and used as a scoring method.
 
+### Invert transforms
+![image](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/invert_transforms.png)
+
+### Volume variation coefficient (VVC)
+![image](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/tta.png)
+
+
 Reference:
 Wang et al., Aleatoric uncertainty estimation with test-time augmentation for medical image segmentation with convolutional neural networks, https://doi.org/10.1016/j.neucom.2019.01.103
 
