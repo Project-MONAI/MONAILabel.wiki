@@ -16,7 +16,5 @@ MONAI Label App
 
 - **Main file:** In this file developers can instantiate the [App class/interface](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/app.py) to create their own MONAI Label App
 
-- **Info file:** In this YAML file users can specify the different hyperparameters needed in the MONAI Label App such as learning rate, batch size, label names, whether to use pretrained model or not, etc 
-
 
 - **Custom requirements file:** Custom requirements for the MONAI Label App. In this file, researchers have the option of specifying the external libraries use in their App ([TensorFlow](https://github.com/tensorflow), [Catalyst](https://github.com/catalyst-team/catalyst), [Kornia](https://kornia.github.io/) etc)
