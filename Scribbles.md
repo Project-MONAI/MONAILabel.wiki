@@ -16,6 +16,7 @@ In the figure, optional inputs are connected with dotted lines. As can be seen, 
 
 MONAILabel provides sample applications for both 1. and 2.
 <br>
+<br>
 
 ## Scribbles-only
 <span class="img_container center" style="display: block;">
