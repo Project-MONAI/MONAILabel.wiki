@@ -32,7 +32,7 @@ Fig. 2. shows the general workflow for these methods. A scribbles-only approach 
 One additional approach (shown in Fig. 3) to improve interaction in such workflows is to use a bounding box for selecting region of interest [[1](https://arxiv.org/pdf/1710.04043.pdf)], where anything outside the bounding box is selected as background scribbles. MONAILabel also provides this functionality by using ROI selection tool.
 
 <span class="img_container center" style="display: block;">
-    <img alt="test" src="https://github.com/masadcv/ScribblesWikiMONAILabelTemp/blob/master/figures/scribbles-boundingbox-roi-apply.png" style="display:block; margin-left: auto; margin-right: auto;" title="Fig. 3. Bounding box based background scribble application." width=60% />
+    <img alt="test" src="https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/scribbles-boundingbox-roi-apply.png" style="display:block; margin-left: auto; margin-right: auto;" title="Fig. 3. Bounding box based background scribble application." width=60% />
     <br>
     <span class="img_caption" style="display: block; text-align: center;">Fig. 3. Bounding box based background scribble application.</span>
 </span>
