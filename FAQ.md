@@ -31,7 +31,7 @@ Users can develop MONAI Label Apps for any modality they want. Version 0.1 of MO
 
 #### **Where should I have the dataset? in the server or client-side?** <a id="dataset"></a>
 
-Researchers/Clinicians can use MONAI Label having their dataset on either side: the server or the client. Currently, the Slicer plugin allows users to upload both images and manual labels to the server. If the dataset is in the server, researchers should locate the labels in a subfolder called "labels" and rename the labels using the prefix "label_final_" + image name (i.e. label_final_IMAGENAME.nii.gz)
+Researchers/Clinicians can use either the file archive or the DICOMweb server to place their images/studies. When using the file archive, users can place their dataset on either side: the MONAI Label server or the client. Currently, the Slicer plugin allows users to upload both images and manual labels to the server. If the dataset is in the server, researchers should locate the labels in a subfolder called "labels" and rename the labels using the prefix "label_final_" + image name (i.e. label_final_IMAGENAME.nii.gz)
 
 #### **Does MONAI Label support multimodality images?** <a id="multimodality"></a>
 
