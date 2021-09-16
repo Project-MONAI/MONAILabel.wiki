@@ -3,7 +3,7 @@ Scribbles are free-hand drawings, such as drawing with a pen on paper, which hav
 MONAILabel provides APIs for implementing scribbles-based interactive segmentation workflows. An overview of such workflows is presented in Fig. 1 below. 
 
 <span class="img_container center" style="display: block;">
-    <img alt="test" src="https://github.com/masadcv/ScribblesWikiMONAILabelTemp/blob/master/figures/scribbles-GeneralScribblesFlow.png" style="display:block; margin-left: auto; margin-right: auto;" title="caption" />
+    <img alt="test" src="https://github.com/masadcv/ScribblesWikiMONAILabelTemp/blob/master/figures/scribbles-GeneralScribblesFlow.png" style="display:block; margin-left: auto; margin-right: auto;" title="Fig. 1. A scribbles-based interactive segmentation workflow." />
     <span class="img_caption" style="display: block; text-align: center;">Fig. 1. A scribbles-based interactive segmentation workflow.</span>
 </span>
 <br>
@@ -18,7 +18,7 @@ MONAILabel provides sample applications for both 1. and 2.
 
 ## 1. Scribbles-only
 <span class="img_container center" style="display: block;">
-    <img alt="test" src="https://github.com/masadcv/ScribblesWikiMONAILabelTemp/blob/master/figures/scribbles-on-the-fly-scribbles.png" style="display:block; margin-left: auto; margin-right: auto;" title="caption" width=70% />
+    <img alt="test" src="https://github.com/masadcv/ScribblesWikiMONAILabelTemp/blob/master/figures/scribbles-on-the-fly-scribbles.png" style="display:block; margin-left: auto; margin-right: auto;" title="Fig. 2. Scribbles-only flow for labelling data." width=70% />
     <br>
     <span class="img_caption" style="display: block; text-align: center;">Fig. 2. Scribbles-only flow for labelling data.</span>
 </span>
@@ -30,7 +30,7 @@ Fig. 2. shows the general workflow for these methods. A scribbles-only approach 
 By using scribbles as interactions in a likelihood-based approach, this method provides a balance between fully-automatic and fully-manual segmentation methods. It is suitable for scenarios where a pre-trained deep learning model is not available, e.g. in cold start situations, as well as when starting to label a new dataset. 
 
 <span class="img_container center" style="display: block;">
-    <img alt="test" src="https://github.com/masadcv/ScribblesWikiMONAILabelTemp/blob/master/figures/scribbles-scribbles-only-mode.png" style="display:block; margin-left: auto; margin-right: auto;" title="caption" width=85% />
+    <img alt="test" src="https://github.com/masadcv/ScribblesWikiMONAILabelTemp/blob/master/figures/scribbles-scribbles-only-mode.png" style="display:block; margin-left: auto; margin-right: auto;" title="Fig. 3. Scribbles-based labelling method currently implemented in all sample apps." width=85% />
     <br>
     <span class="img_caption" style="display: block; text-align: center;">Fig. 3. Scribbles-based labelling method currently implemented in all sample apps.</span>
 </span>
@@ -46,7 +46,7 @@ By using scribbles as interactions in a likelihood-based approach, this method p
 The workflow for this approach uses all connections in Fig. 1. It relies on a pre-trained deep learning model to provide initial segmentations which are shown to an annotator who provides scribbles in places where corrections are required. The original input volume, deep learning model's output and user-scribbles are then used in scribbles-based label refinement stage which applies the correction using an energy optimisation technique (as shown in Fig. 4). The process can be repeated to provide additional user-scribbles to further refine the initial segmentations after which the label is saved into a dataset.
 
 <span class="img_container center" style="display: block;">
-    <img alt="test" src="https://github.com/masadcv/ScribblesWikiMONAILabelTemp/blob/master/figures/scribbles-scribbles-based-label-refine.png" style="display:block; margin-left: auto; margin-right: auto;" title="caption"width=70% />
+    <img alt="test" src="https://github.com/masadcv/ScribblesWikiMONAILabelTemp/blob/master/figures/scribbles-scribbles-based-label-refine.png" style="display:block; margin-left: auto; margin-right: auto;" title="Fig. 4. Scribbles-based label refinement approach used for refining initial segmentation labels from a deep learning model."width=70% />
     <br>
     <span class="img_caption" style="display: block; text-align: center;">Fig. 4. Scribbles-based label refinement approach used for refining initial segmentation labels from a deep learning model.</span>
 </span>
