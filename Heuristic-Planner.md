@@ -1,0 +1,1 @@
+The heuristic planner is an algorithm that considers available GPU memory, spacing, spatial size, max intensity and min intensity to define transform hyperparamters used in training and inference.
