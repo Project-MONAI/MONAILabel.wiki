@@ -30,7 +30,7 @@ Fig. 2. shows the general workflow for these methods. A scribbles-only approach 
 One additional approach (shown in Fig. 3) to improve interaction in such workflows is to use a bounding box for selecting region of interest [[1](https://arxiv.org/pdf/1710.04043.pdf)], where anything outside the bounding box is selected as background scribbles. MONAILabel also provides this functionality by using ROI selection tool.
 
 <span class="img_container center" style="display: block;">
-    <img alt="test" src="https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/scribbles-boundingbox-roi-apply.png" style="display:block; margin-left: auto; margin-right: auto;" title="Fig. 3. Bounding box based background scribble application." width=60% />
+    <img alt="test" src="https://github.com/masadcv/ScribblesWikiMONAILabelTemp/blob/master/figures/scribbles-boundingbox-roi-apply.png" style="display:block; margin-left: auto; margin-right: auto;" title="Fig. 3. Bounding box based background scribble application." width=60% />
     <br>
     <span class="img_caption" style="display: block; text-align: center;">Fig. 3. Bounding box based background scribble application.</span>
 </span>
@@ -44,11 +44,9 @@ By using scribbles as interactions in a likelihood-based approach, this method p
     <span class="img_caption" style="display: block; text-align: center;">Fig. 4. Scribbles-based labelling method currently implemented in all sample apps.</span>
 </span>
 <br>
-
 <br>
 
 > Tip: All current MONAILabel sample apps include one implementation of this mode called `Histogram+GraphCut`, which is based on methods from [[2](https://cs.uwaterloo.ca/~yboykov/Papers/pami04.pdf) and [[4](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/Criminisi_eccv2008.pdf)]. The flow for this approach is shown in Fig. 4. You may find this [short demo for MONAILabel-based scribbles-only flow](https://www.youtube.com/watch?v=yhC27V3PvIQ) helpful in understanding its usage.
-
 <br>
 
 ## Scribbles-based Label Refinement
@@ -60,7 +58,6 @@ The workflow for this approach uses all connections in Fig. 1. It relies on a pr
     <span class="img_caption" style="display: block; text-align: center;">Fig. 5. Scribbles-based label refinement approach used for refining initial segmentation labels from a deep learning model.</span>
 </span>
 <br>
-
 <br>
 
 
