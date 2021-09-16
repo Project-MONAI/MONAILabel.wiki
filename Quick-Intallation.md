@@ -18,10 +18,10 @@ If you'd like to go into more technical stuff or you want to contribute to the m
   
   # Download Sample Apps
   monailabel apps # list sample apps
-  monailabel apps --download --name deepedit_left_atrium --output /workspace/apps/
+  monailabel apps --download --name deepedit --output /workspace/apps/
   
   # Start Server
-  monailabel start_server --app /workspace/apps/deepedit_left_atrium --studies /workspace/datasets/Task02_Heart/imagesTr
+  monailabel start_server --app /workspace/apps/deepedit --studies /workspace/datasets/Task02_Heart/imagesTr
 ```
 
 ### Windows
@@ -46,10 +46,10 @@ Make sure you have python 3.x version environment with PyTorch + CUDA installed.
   
   # Download Sample Apps
   monailabel apps # List sample apps
-  monailabel apps --download --name deepedit_left_atrium --output C:\Workspace\Apps
+  monailabel apps --download --name deepedit --output C:\Workspace\Apps
   
   # Start Server
-  monailabel start_server --app C:\Workspace\Apps\deepedit_left_atrium --studies C:\Workspace\Datasets\Task02_Heart\imagesTr
+  monailabel start_server --app C:\Workspace\Apps\deepedit --studies C:\Workspace\Datasets\Task02_Heart\imagesTr
 ```
 
 > Once you start the MONAI Label Server, by default it will be up and serving at http://127.0.0.1:8000/. Open the serving
@@ -57,4 +57,8 @@ Make sure you have python 3.x version environment with PyTorch + CUDA installed.
 
 ### 3D Slicer
 
-Refer [3D Slicer plugin](plugins/slicer) for installing and running the MONAI Label plugin in 3D Slicer.
+Refer to [3DSlicer](https://github.com/Project-MONAI/MONAILabel/tree/main/plugins/slicer) for installing and running the MONAI Label plugin in 3D Slicer.
+
+### OHIF Viewer
+
+Refer to [OHIF viewer](https://github.com/Project-MONAI/MONAILabel/tree/main/plugins/ohif) for running and using OHIF Viewer in MONAI Label. 
