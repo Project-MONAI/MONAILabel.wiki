@@ -15,6 +15,7 @@ In the figure, optional inputs are connected with dotted lines. As can be seen, 
 2. **Scribbles-based label refinement**: refines segmentations from a deep learning model using user-scribbles.  
 
 MONAILabel provides sample applications for both 1. and 2.
+<br>
 
 ## Scribbles-only
 <span class="img_container center" style="display: block;">
