@@ -16,7 +16,7 @@ In the figure, optional inputs are connected with dotted lines. As can be seen, 
 
 MONAILabel provides sample applications for both 1. and 2.
 
-## 1. Scribbles-only
+## Scribbles-only
 <span class="img_container center" style="display: block;">
     <img alt="test" src="https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/scribbles-on-the-fly-scribbles.png" style="display:block; margin-left: auto; margin-right: auto;" title="Fig. 2. Scribbles-only flow for labelling data." width=70% />
     <br>
@@ -42,7 +42,7 @@ By using scribbles as interactions in a likelihood-based approach, this method p
 
 <br>
 
-## 2. Scribbles-based Label Refinement
+## Scribbles-based Label Refinement
 The workflow for this approach uses all connections in Fig. 1. It relies on a pre-trained deep learning model to provide initial segmentations which are shown to an annotator who provides scribbles in places where corrections are required. The original input volume, deep learning model's output and user-scribbles are then used in scribbles-based label refinement stage which applies the correction using an energy optimisation technique (as shown in Fig. 4). The process can be repeated to provide additional user-scribbles to further refine the initial segmentations after which the label is saved into a dataset.
 
 <span class="img_container center" style="display: block;">
