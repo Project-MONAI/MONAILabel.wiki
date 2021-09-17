@@ -37,6 +37,7 @@ One additional approach (shown in Fig. 3) to improve interaction in such workflo
     <span class="img_caption" style="display: block; text-align: center;">Fig. 3. Bounding box based background scribble application.</span>
 </span>
 <br>
+<br>
 
 By using scribbles as interactions in a likelihood-based approach, this method provides a balance between fully-automatic and fully-manual segmentation methods. It is suitable for scenarios where a pre-trained deep learning model is not available, e.g. in cold start situations, as well as when starting to label a new dataset. 
 
@@ -48,8 +49,7 @@ By using scribbles as interactions in a likelihood-based approach, this method p
 <br>
 <br>
 
-> Tip: All current MONAILabel sample apps include one implementation of this mode called `Histogram+GraphCut`, which is based on methods from [[2](https://cs.uwaterloo.ca/~yboykov/Papers/pami04.pdf) and [[4](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/Criminisi_eccv2008.pdf)]. The flow for this approach is shown in Fig. 4. You may find this [short demo for MONAILabel-based scribbles-only flow](https://www.youtube.com/watch?v=yhC27V3PvIQ) helpful in understanding its usage.
-<br>
+> Tip: All current MONAILabel sample apps include one implementation of this mode called `Histogram+GraphCut`, which is based on methods from [[2](https://cs.uwaterloo.ca/~yboykov/Papers/pami04.pdf)] and [[4](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/Criminisi_eccv2008.pdf)]. The flow for this approach is shown in Fig. 4. You may find this [short demo for MONAILabel-based scribbles-only flow](https://www.youtube.com/watch?v=yhC27V3PvIQ) helpful in understanding its usage.
 
 ## Scribbles-based Label Refinement
 The workflow for this approach uses all connections in Fig. 1. It relies on a pre-trained deep learning model to provide initial segmentations which are shown to an annotator who provides scribbles in places where corrections are required. The original input volume, deep learning model's output and user-scribbles are then used in scribbles-based label refinement stage which applies the correction using an energy optimisation technique (as shown in Fig. 5). The process can be repeated to provide additional user-scribbles to further refine the initial segmentations after which the label is saved into a dataset.
@@ -64,8 +64,6 @@ The workflow for this approach uses all connections in Fig. 1. It relies on a pr
 
 
 > Tip: The MONAILabel sample apps zoo at [https://github.com/diazandr3s/MONAILabel-Apps](https://github.com/diazandr3s/MONAILabel-Apps) provides [an implementation of scribbles-based label refinement approach](https://github.com/diazandr3s/MONAILabel-Apps/tree/AppsV02/segmentation_spleen_scribbles) from [[1](https://arxiv.org/pdf/1710.04043.pdf)] as an example to demonstrate the use-case for such approaches.
-
-<br>
 
 ---
 [[1] Wang, Guotai, et al. "Interactive medical image segmentation using deep learning with image-specific fine tuning." IEEE transactions on medical imaging 37.7 (2018): 1562-1573.](https://arxiv.org/pdf/1710.04043.pdf)
