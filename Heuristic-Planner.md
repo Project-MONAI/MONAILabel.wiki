@@ -1,13 +1,1 @@
-The heuristic planner is an algorithm that considers available GPU memory, spacing, spatial size, max intensity and min intensity to define transform hyperparameters used in training and inference.
-
-### GPU memory
-
-
-### Spacing
-
-
-
-### Spatial Size
-
-
-### Intensity Stats
+The [heuristic planner](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/utils/others/planner.py) is an algorithm that defines the data augmentation hyperparameters and spatial size based on the available GPU memory. To do this, the algorithm reads several images from the studies and checks spacing, spatial size, max intensity and min intensity. To activate this, the user should set in 'true' the flag **heuristic_planner** when starting the App.
