@@ -22,3 +22,6 @@ Wang et al., Aleatoric uncertainty estimation with test-time augmentation for me
 
 
 ## [Epistemic Uncertainty](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/tasks/scoring/epistemic.py)
+
+![image](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/dropout_active_learning.png)
+
