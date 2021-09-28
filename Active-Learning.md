@@ -21,7 +21,9 @@ Reference:
 Wang et al., Aleatoric uncertainty estimation with test-time augmentation for medical image segmentation with convolutional neural networks, https://doi.org/10.1016/j.neucom.2019.01.103
 
 
-## [Epistemic Uncertainty](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/tasks/scoring/epistemic.py)
+## [Epistemic Uncertainty using Dropout](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/tasks/scoring/epistemic.py)
+
+Epistemic Uncertainty or model-based uncertainty is a scoring strategy where data samples are scored based on a measure of the uncertainty as per the model. It can be observed in the figure below that if dropout is introduced in different layers of the network, it can be observed that the predictions are different every time different connections between the layers are dropped out. The entropy measure across the multiple predictions is termed as the uncertainty of the image
 
 ![image](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/dropout_active_learning.png)
 
