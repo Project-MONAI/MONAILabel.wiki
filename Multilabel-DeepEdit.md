@@ -6,3 +6,21 @@ Similar to the single label DeepEdit, the training process of the multilabel Dee
 
 ![DeepEdit Schema for Training](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/deepedit_multilabel_schema.png)
 
+To train this model, we used the [Beyond the Cranial Vault Challenge dataset](https://www.synapse.org/#!Synapse:syn3193805/wiki/217789), which is composed of 30 images each one with 13 labels: 
+
+1. spleen
+1. right kidney
+1. left kidney
+1. gallbladder
+1. esophagus
+1. liver
+1. stomach
+1. aorta
+1. inferior vena cava
+1. portal vein and splenic vein
+1. pancreas
+1. right adrenal gland
+1. left adrenal gland
+
+
+If you would like to train the multilabel deepedit App on the BTCV dataset or any other dataset, you should first define the dictionary [label_names](https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/deepedit_multilabel/main.py#L52) in the main file before you start the training process.
