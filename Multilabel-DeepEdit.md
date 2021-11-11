@@ -1,13 +1,8 @@
-[Multilabel DeepEdit](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit_multilabel) generalizes the DeepEdit App. This means it addresses the single and multilabel segmentation tasks. Similar to the DeepEdit, this App combines the power of two models in one single architecture: automatic inference, as a standard segmentation method (i.e. UNet), and interactive segmentation using clicks.
+[Multilabel DeepEdit](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit_multilabel) generalizes the DeepEdit App. This means it addresses the single and multilabel segmentation tasks. Similar to DeepEdit, this App combines the power of two models in one single architecture: automatic inference, as a standard segmentation method (i.e. UNet), and interactive segmentation using clicks.
 
 ### Training schema:
 
-The training process of a DeepEdit App involves a combination of simulated clicks and standard training. As shown in the next figure, the input of the network is a concatenation of three tensors: image, positive (foreground) and negative (background) points or clicks. This model has two types of training: For some iterations, tensors representing the foreground and background points are zeros and for other iterations, positive and negative clicks are simulated so the model can receive inputs for interactive segmentation. For the click simulation, users can take advantage of the already developed [transforms](https://docs.monai.io/en/latest/_modules/monai/apps/deepgrow/transforms.html) and [engines](https://github.com/Project-MONAI/MONAI/tree/dev/monai/engines) in MONAI. 
+Similar to the single label DeepEdit, the training process of the multilabel DeepEdit App involves a combination of simulated clicks and standard training. As shown in the next figure, the input of the network is a concatenation of N tensors: image, and one channel per label including background containing the simulated points or clicks. This model has two types of training: For some iterations, tensors representing the clicks for each label are zeros and for the other part of the iterations, clicks are simulated so the model can receive inputs for interactive segmentation. For the clicks simulation, we developed new DeepGrow transforms that support multilabel click simulation.
 
 ![DeepEdit Schema for Training](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/deepEdit_training.png)
 
-### Inference schema:
-
-As mentioned before, DeepEdit combined the power of a standard and an interactive segmentation algorithm in one single model. In the following schema, it is possible to see the two types of inputs this model can process: Standard segmentation (foreground and background points are zero) and interactive segmentation where the foreground and background points are represented in tensors.
-
-![DeepEdit Schema for Testing](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/DeepEdit_testing.png)
