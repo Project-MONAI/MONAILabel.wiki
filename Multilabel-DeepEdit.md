@@ -38,12 +38,19 @@ For demo purposes, we trained the multilabel DeepEdit App using the DynUnet and 
             "background": 0,
             }
 ``
+## **Results**
+
 
 The next image shows a sample result obtained using the multilabel DeepEdit App and DynUNet as backbone:
 
-![DYnUNet](https://raw.githubusercontent.com/Project-MONAI/MONAILabel/main/docs/images/demo.png)
+![DynUNet](https://raw.githubusercontent.com/Project-MONAI/MONAILabel/main/docs/images/demo.png)
 
-To start this App, users can decide whether to use DynUNet or UNETR as this:
+The next image shows a sample result obtained using the multilabel DeepEdit App and UNETR as backbone:
+
+![UNETR](https://raw.githubusercontent.com/Project-MONAI/MONAILabel/main/docs/images/demo.png)
+
+
+If the user wants to start this App, please choose whether to use DynUNet or UNETR as backbone:
 
 - For DynUnet network: 
 
