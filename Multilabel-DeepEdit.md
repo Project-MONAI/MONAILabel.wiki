@@ -47,7 +47,7 @@ The next image shows a sample result obtained using the multilabel DeepEdit App 
 
 The next image shows a sample result obtained using the multilabel DeepEdit App and UNETR as backbone:
 
-![UNETR](https://raw.githubusercontent.com/Project-MONAI/MONAILabel/main/docs/images/demo.png)
+![UNETR](https://raw.githubusercontent.com/Project-MONAI/MONAILabel/main/docs/images/multilabel_deepedit_unetr.png)
 
 
 If the user wants to start this App, please choose whether to use DynUNet or UNETR as backbone:
