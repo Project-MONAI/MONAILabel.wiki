@@ -47,8 +47,8 @@ To start this App, users can decide whether to use DynUNet or UNETR as this:
 
 - For DynUnet network: 
 
-monailabel start_server -a /PATH_TO_APPS/deepedit_multilabel/ -s /PATH_TO_DATASET/ 
+``monailabel start_server -a /PATH_TO_APPS/deepedit_multilabel/ -s /PATH_TO_DATASET/ ``
 
 - For UNETR network: 
 
-monailabel start_server -a /PATH_TO_APPS/deepedit_multilabel/ -s /PATH_TO_DATASET/ --conf network unetr
+``monailabel start_server -a /PATH_TO_APPS/deepedit_multilabel/ -s /PATH_TO_DATASET/ --conf network unetr``
