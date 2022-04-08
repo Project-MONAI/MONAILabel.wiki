@@ -6,7 +6,7 @@ In order to create a single label segmentation App, users can start by running t
 
 > **monailabel apps --name generic_segmentation --download --output myApp** 
 
-to create a [non-interactive segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/generic_segmentation) App. Then, change the ROI size, image spacing, and other transforms in the [train_post_processing](https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/generic_segmentation/lib/train.py) method if necessary. Otherwise, just organise the dataset as explained next.
+to create a [non-interactive segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/radiology#segmentation) App. Then, change the ROI size, image spacing, and other transforms in the [train_post_processing](https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/generic_segmentation/lib/train.py) method if necessary. Otherwise, just organise the dataset as explained next.
 
 ### Starting From Your Own Dataset
 
