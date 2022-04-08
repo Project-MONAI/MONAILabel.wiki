@@ -5,9 +5,9 @@ The Training process of a DeepGrow model is different compared to traditional de
 
 ![image](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/deepgrow_2d_workflow.png)
 
-MONAI Label employs DeepGrow for the annotation of 3D medical images (Magnetic Resonance (MR) and Computed Tomography (CT)).
-- [DeepGrow](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow)
-- [DeepGrow Left Atrium Annotation for MR Images](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow_left_atrium)
+MONAI Label employs DeepGrow for the annotation of 3D medical images (Magnetic Resonance (MR) or Computed Tomography (CT)).
+
+- [DeepGrow](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/radiology#deepgrow)
 
 **Hint: For the 2D version of the DeepGrow Apps, points in the Slicer plugin should be provided in the Axial view of the image.**
 
