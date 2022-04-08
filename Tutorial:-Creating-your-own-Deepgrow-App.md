@@ -1,6 +1,6 @@
 The simplest way to start off creating your own app is to clone a copy of any one of the sample-apps and then edit your way through. The below article will cover guidelines on what to modify first.
 
-We will be using the [Deepgrow](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow) as an example. The ``main.py`` is the easiest to start with.
+We will be using the [Deepgrow](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/radiology#deepgrow) as an example. The ``main.py`` is the easiest to start with.
 
 ## Clear out prior URL's for random weight initialization
 These define the network structure and download a set of pre-trained weights for good initialization for training. They can be disabled by commenting out a similar line as shown below:
