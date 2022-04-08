@@ -12,7 +12,7 @@
 
 #### **What is a MONAI Label App?** <a id="whatis"></a>
 
-It is a software application that developers designed to run on the MONAI Label server. It is where researchers or developers define their own pipeline to facilitate the image annotation process. They can use the provided Slicer MONAI Label plugin or customize their own to process inputs and outputs sent to the App. An example of this is [DeepEdit](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/generic_deepedit), which uses clicks provided by the user/clinician to facilitate the image annotation.
+It is a software application that developers designed to run on the MONAI Label server. It is where researchers or developers define their own pipeline to facilitate the image annotation process. They can use the provided Slicer MONAI Label plugin or customize their own to process inputs and outputs sent to the App. An example of this is [DeepEdit](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/radiology#deepedit), which uses clicks provided by the user/clinician to facilitate the image annotation.
 
 #### **What is the difference between DeepGrow and DeepEdit?** <a id="difference"></a>
 
