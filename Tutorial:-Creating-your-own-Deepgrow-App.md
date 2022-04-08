@@ -33,7 +33,7 @@ For DeepGrow 2D the batchsize is set to 4.
 
 ### Additional Transforms
 
-If there occurs a situation where there is a need of a transform that does not exist in Project MONAI, additional transforms can be introduced [here](https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/deepgrow/lib/transforms.py).
+If there occurs a situation where there is a need of a transform that does not exist in Project MONAI, additional transforms can be introduced [here](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/radiology/lib/transforms).
 
 References:
 
