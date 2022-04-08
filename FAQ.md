@@ -54,7 +54,7 @@ Yes, users can send to the server any file their App uses as input. It can be po
 
 Currently the 'Model Update' process based on the validation split hyper-parameter randomly selects the 3D volumes for the validation. However, it is possible that a user/developer would want to fix the validation split as they might be interested in observing the consistent performance improvements over a fixed set.
 
-This can be done easily in the custom app that is being created by the user. The template for a custom app always has main.py. For e.g please look at the following lines of code in the interface `[app.py](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/app.py)`:
+This can be done easily in the custom app that is being created by the user. The template for a custom app always has main.py. For e.g please look at the following lines of code in the interface [app.py](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/interfaces/app.py):
 
 `# Datalist for train/validation`
 `partition_dataset(datalist, ratios=[(1 - val_split), val_split], shuffle=shuffle)`
