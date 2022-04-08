@@ -10,10 +10,7 @@ to create a [non-interactive segmentation](https://github.com/Project-MONAI/MONA
 
 ### Starting From Your Own Dataset
 
-This example shows the use of nifty files (compressed and uncompressed) with a single modality for segmentation. As with all the Apps, the user has two options to organise the dataset: (1) upload images and labels through the Slicer module, or (2) organising the dataset on the server-side. For the latter, the researcher should make sure the folder contains the images and a subfolder called **labels/final** containing the labels with exactly the same image name.
-
-![Data Organization](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/data_organization.png)
-
+This example shows the use of nifty files (compressed and uncompressed) with a single modality for segmentation. As with all the Apps, the user has two options to organise the dataset: (1) upload images and labels through the Slicer module, or (2) organising the dataset on the server-side. For the latter, the researcher should make sure the folder contains the images and a subfolder called **labels/final** containing the labels with exactly the same image name. As it is shown here: https://youtu.be/o8HipCgSZIw?t=748
 
 ## Troubleshooting
 
