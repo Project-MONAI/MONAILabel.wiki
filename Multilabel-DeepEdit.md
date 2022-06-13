@@ -54,8 +54,8 @@ If the user wants to start this App, please choose whether to use DynUNet or UNE
 
 - For DynUnet network: 
 
-``monailabel start_server -a /PATH_TO_APPS/deepedit_multilabel/ -s /PATH_TO_DATASET/ ``
+``monailabel start_server -a /PATH_TO_APPS/radiology/ -s /PATH_TO_DATASET/ --conf deepedit``
 
 - For UNETR network: 
 
-``monailabel start_server -a /PATH_TO_APPS/deepedit_multilabel/ -s /PATH_TO_DATASET/ --conf network unetr``
+``monailabel start_server -a /PATH_TO_APPS/radiology/ -s /PATH_TO_DATASET/ --conf deepedit --conf network unetr``
