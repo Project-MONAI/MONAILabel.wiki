@@ -6,9 +6,15 @@ In MONAI label, the developer creates their own scoring strategy based on which 
 
 Currently, MONAI Label offers two Active Learning strategies that researchers can use to accelerate the training process. One is based on the uncertainty that comes from the dataset (Aleatoric uncertainty) using Test Time Augmentation (TTA) and the other one is based on the uncertainty that comes from the model (Epistemic Uncertainty) using Dropout.
 
+## [Epistemic Uncertainty using Dropout](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/tasks/scoring/epistemic.py)
+
+Epistemic Uncertainty or model-based uncertainty is a scoring strategy where data samples are scored based on a measure of the uncertainty as per the model. It can be observed in the figure below that if dropout is introduced in different layers of the network, it can be observed that the predictions are different every time different connections between the layers are dropped out. The entropy measure across the multiple predictions is termed as the uncertainty of the image
+
+![image](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/dropout_active_learning.png)
+
 ## Aleatoric uncertainty estimation using [Test Time Augmentation (TTA)](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/tasks/scoring/tta.py)
 
-Test time augmentations are a useful feature for computing uncertainty, as well as observing the network's dependency on the applied random transforms. MONAI Label offers TTA as one of the scoring methods. TTA uses transform(s) that are applied to each image. Those transforms should have their corresponding inverse so the image can be returned to the same spatial reference. Then metrics such as the volume variation coefficient (vvc) can be computed and used as a scoring method.
+Test time augmentations [2] are a useful feature for computing uncertainty, as well as observing the network's dependency on the applied random transforms. MONAI Label offers TTA as one of the scoring methods. TTA uses transform(s) that are applied to each image. Those transforms should have their corresponding inverse so the image can be returned to the same spatial reference. Then metrics such as the volume variation coefficient (vvc) can be computed and used as a scoring method.
 
 ### Invert transforms
 ![image](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/invert_transforms.png)
@@ -18,16 +24,9 @@ Test time augmentations are a useful feature for computing uncertainty, as well 
 
 
 Reference:
-Wang et al., Aleatoric uncertainty estimation with test-time augmentation for medical image segmentation with convolutional neural networks, https://doi.org/10.1016/j.neucom.2019.01.103
-
-
-## [Epistemic Uncertainty using Dropout](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/tasks/scoring/epistemic.py)
-
-Epistemic Uncertainty or model-based uncertainty is a scoring strategy where data samples are scored based on a measure of the uncertainty as per the model. It can be observed in the figure below that if dropout is introduced in different layers of the network, it can be observed that the predictions are different every time different connections between the layers are dropped out. The entropy measure across the multiple predictions is termed as the uncertainty of the image
-
-![image](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/dropout_active_learning.png)
-
-References:
 
 [1] Nath, V., Yang, D., Landman, B. A., Xu, D., & Roth, H. R. (2020). Diminishing uncertainty within the training pool: Active learning for medical image segmentation. IEEE Transactions on Medical Imaging, 40(10), 2534-2547.
+
+
+[2] Wang et al., Aleatoric uncertainty estimation with test-time augmentation for medical image segmentation with convolutional neural networks, https://doi.org/10.1016/j.neucom.2019.01.103
 
