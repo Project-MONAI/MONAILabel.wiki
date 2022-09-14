@@ -8,11 +8,13 @@ Currently, MONAI Label offers three Active Learning strategies that researchers 
 
 ## [Epistemic Based Variance Uncertainty Using Dropout](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/tasks/scoring/epistemic_v2.py)
 
+Epistemic Uncertainty or model-based uncertainty is a scoring strategy where data samples are scored based on a measure of the uncertainty as per the model. It can be observed in the below figure that certain connection in a neural network are dropped during inference to generate varying predictions. The varying predictions can be observed in the focus boxes in the below figure. Variance is computed given 'N' predictions, this variance is used as uncertainty to rank unlabeled data to select 'most uncertain' samples for annotation
+
 ![image](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/variance_uncertainty_wikifigure_sep_2022.png)
 
 ## [Epistemic Based Entropy Uncertainty Using Dropout](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/tasks/scoring/epistemic.py)
 
-Epistemic Uncertainty or model-based uncertainty is a scoring strategy where data samples are scored based on a measure of the uncertainty as per the model. It can be observed in the figure below that if dropout is introduced in different layers of the network, it can be observed that the predictions are different every time different connections between the layers are dropped out. The entropy measure across the multiple predictions is termed as the uncertainty of the image
+It can be observed in the figure below that if dropout is introduced in different layers of the network, it can be observed that the predictions are different every time different connections between the layers are dropped out. The entropy measure across the multiple predictions is termed as the uncertainty of the image
 
 ![image](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/dropout_active_learning.png)
 
