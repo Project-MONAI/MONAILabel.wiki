@@ -6,9 +6,9 @@ MONAI Label is composed of the following key components:
 
 - [MONAI Label Server](https://github.com/Project-MONAI/MONAILabel/tree/main/monailabel/endpoints)
 - [MONAI Label Sample Apps](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps)
-  - [DeepGrow](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/generic_deepgrow)
-  - [DeepEdit](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/generic_deepedit)
-  - [Automatic Segmentation (UNet)](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/generic_segmentation)
+  - [DeepGrow](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/radiology#deepgrow)
+  - [DeepEdit](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/radiology#deepedit)
+  - [Automatic Segmentation (UNet)](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/radiology#segmentation)
 - MONAI Label Sample Datasets
 - 3DSlicer Viewer
 - DICOMweb server support
