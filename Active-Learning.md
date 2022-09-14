@@ -4,7 +4,11 @@ Active learning as a framework has a straight objective to select the data point
 
 In MONAI label, the developer creates their own scoring strategy based on which the next sample can be chosen. All sample-apps are equipped with a basic skeleton to allow for the development of a scoring strategy. For example [here](https://github.com/Project-MONAI/MONAILabel/blob/main/sample-apps/deepedit/lib/activelearning.py) in the DeepEdit App.
 
-Currently, MONAI Label offers two Active Learning strategies that researchers can use to accelerate the training process. One is based on the uncertainty that comes from the dataset (Aleatoric uncertainty) using Test Time Augmentation (TTA) and the other one is based on the uncertainty that comes from the model (Epistemic Uncertainty) using Dropout.
+Currently, MONAI Label offers three Active Learning strategies that researchers can use to accelerate the training process. Two are based on the uncertainty that comes from the model (Epistemic Uncertainty or model-based uncertainty as referred in scientific literature) using Dropout namely Entropy & Variance. The other one is based on the uncertainty that comes from the dataset (Aleatoric uncertainty or data-based uncertainty) using Test Time Augmentation (TTA).
+
+## [Epistemic Based Variance Uncertainty Using Dropout](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/tasks/scoring/epistemic_v2.py)
+
+![image](https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/variance_uncertainty_wikifigure_sep_2022.png)
 
 ## [Epistemic Based Entropy Uncertainty Using Dropout](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/tasks/scoring/epistemic.py)
 
