@@ -21,12 +21,10 @@ The MONAI Label server allows/serves the integration of functionalities: active 
 ## MONAI Label Sample Apps
 
 The currently available [sample apps in MONAI Label](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps) are the following.
-* [DeepEdit](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepedit)
-* [DeepGrow](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow)
-* [Left-atrium semantic segmentation in the heart using DeepGrow](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/deepgrow_left_atrium)
-* [Segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation).
-* [Spleen semantic segmentation using vanilla Unet](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_spleen)
-* [Left-atrium semantic segmentation in the heart using vanilla UNet](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/segmentation_left_atrium)
+* [DeepEdit](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/radiology#deepedit)
+* [DeepGrow](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/radiology#deepgrow)
+* [Segmentation](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/radiology#segmentation).
+* [Spleen semantic segmentation using vanilla Unet](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/radiology#segmentation_spleen)
 
 ## MONAI Label Sample Datasets
 
