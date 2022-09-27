@@ -1,4 +1,4 @@
-[DeepEdit](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/radiology#deepedit) is an algorithm that combines the power of two models in one single architecture. It allows the user to perform inference, as a standard segmentation method (i.e. UNet), and also to interactively segment part of an image using clicks ([Sakinis et al.](https://arxiv.org/abs/1903.08205)). DeepEdit aims to facilitate the user experience and at the same time the development of new active learning techniques. 
+[DeepEdit](https://github.com/Project-MONAI/MONAILabel/tree/main/sample-apps/radiology#deepedit) is an algorithm that combines the power of two models in one single architecture. It allows the user to perform inference, as a standard segmentation method (i.e. UNet), and also to interactively segment part of an image using clicks ([Diaz-Pinto et al.](https://link.springer.com/chapter/10.1007/978-3-031-17027-0_2)). DeepEdit aims to facilitate the user experience and at the same time the development of new active learning techniques. 
 
 ### Training schema:
 
