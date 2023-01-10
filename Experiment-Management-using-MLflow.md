@@ -37,10 +37,12 @@ Once the training is on, MLflow will generate recording files on the filesystem 
 
 `mlflow server --backend-store-uri <MLflow Tracking URI>`
 
+- Basic parameters and metrics with MONAI Label trainings.
+
 <p align = "center"><img src="https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/mlflow2.png" alt="drawing" width="400"/></p>
 
 ### 3. Interactive Training and Experiments
 
 MONAI Label offers active learning and interactive labeling experience, users can annotate datasets and optimize models by iterations. MONAI Label + MLflow offers to track multiple experiment runs, users can find different experiment runs in the MLflow server and platform.
-
+Experiment management using MLflow with three iterations training:
 <p align = "center"><img src="https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/mlflow3.png" alt="drawing" width="1100"/></p>
