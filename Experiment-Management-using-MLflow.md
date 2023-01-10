@@ -25,7 +25,7 @@ Suppose one annotation loop is finished, and ready to train those new labels, th
 
 - Select **train** in the Section dropdown scroll, then select the model for training (e.g., segmentation_spleen). 
 - In the `Options`, users can choose **mlflow** for experiment management, or choose **None** to disable it.
-- Users can set the MLflow recording file path for the experiment run. The path needs to be in URI format, such as `file:/`/<path to mlflow file>`
+- Users can set the MLflow recording file path for the experiment run. The path needs to be in URI format, such as `file://<path to mlflow file>`
 
 Note: if no URI is provided, MONAI Label server will automatically set the MLflow tracking URI, use the Radiology app as an example, and the MLflow tracking files will be saved to: `<path to radiology app>/radiology/model/segmentation_spleen/train_01/mlruns`. Users can find the tracking URI in the MONAI Label server logs.
 
@@ -44,5 +44,7 @@ Once the training is on, MLflow will generate recording files on the filesystem 
 ### 3. Interactive Training and Experiments
 
 MONAI Label offers active learning and interactive labeling experience, users can annotate datasets and optimize models by iterations. MONAI Label + MLflow offers to track multiple experiment runs, users can find different experiment runs in the MLflow server and platform.
+
 Experiment management using MLflow with three iterations training:
+
 <p align = "center"><img src="https://github.com/Project-MONAI/MONAILabel/blob/main/docs/images/mlflow3.png" alt="drawing" width="1100"/></p>
