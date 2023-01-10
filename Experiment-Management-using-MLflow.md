@@ -27,7 +27,11 @@ Suppose one annotation loop is finished, and ready to train those new labels, th
 - In the `Options`, users can choose **mlflow** for experiment management, or choose **None** to disable it.
 - Users can set the MLflow recording file path for the experiment run. The path needs to be in URI format, such as `file://<path to mlflow file>`
 
-Note: if no URI is provided, MONAI Label server will automatically set the MLflow tracking URI, use the Radiology app as an example, and the MLflow tracking files will be saved to: `<path to radiology app>/radiology/model/segmentation_spleen/train_01/mlruns`. Users can find the tracking URI in the MONAI Label server logs.
+Note: if no URI is provided, MONAI Label server will automatically set the MLflow tracking URI, use the Radiology app as an example, and the MLflow tracking files will be saved to: 
+
+`<path to radiology app>/radiology/model/segmentation_spleen/train_01/mlruns`. 
+
+Users can find the tracking URI in the MONAI Label server logs.
 
 - tracking_experiment_name: Users can set the tracking run name, MONAI Label will automatically set the default name by the model and number of iterations run if left blank.
 
