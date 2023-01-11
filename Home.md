@@ -21,9 +21,6 @@ To start using MONAI Label please visit the [Quick Installation page](https://gi
 * [Use-cases](Use-cases)
 * [Additional Interaction in Slicer](https://github.com/Project-MONAI/MONAILabel/wiki/Add-New-Interaction-in-Slicer-plugin)
 * [FAQ](https://github.com/Project-MONAI/MONAILabel/wiki/FAQ)
-* Tutorials:
-  * [Automatic Segmentation](https://github.com/Project-MONAI/MONAILabel/wiki/Automatic-Segmentation)
-  * [DeepGrow Tutorial](https://github.com/Project-MONAI/MONAILabel/wiki/Tutorial:-Creating-your-own-Deepgrow-App)
 
 
 ## Related links
