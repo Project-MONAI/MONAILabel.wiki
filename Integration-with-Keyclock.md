@@ -51,6 +51,41 @@ Example:
 
 
 # Enable Auth in MONAI Label
+> Auth is enabled only from [0.7.0rc2](https://pypi.org/project/monailabel/0.7.0rc2/)
+>
+> Run `pip install monailabel>=0.7.0rc2 -U` to update/install latest monailabel
+
+Following are corresponding [configs](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/config.py) for Auth Related in MONAI Label
+
+| Name                            | Type | Default                                 | Description                                             |
+|---------------------------------|------|-----------------------------------------|---------------------------------------------------------|
+| MONAI_LABEL_AUTH_ENABLE         | bool | False                                   | Enable or Disable Auth                                  |
+| MONAI_LABEL_AUTH_REALM_URI      | str  | http://localhost:8080/realms/monailabel | Realm URI for Auth Server                               |
+| MONAI_LABEL_AUTH_TIMEOUT        | int  | 10                                      | Connect Timeout to Auth Server                          |
+| MONAI_LABEL_AUTH_CLIENT_ID      | str  | monailabel-app                          | Client ID for Auth Server                               |
+| MONAI_LABEL_AUTH_ROLE_ADMIN     | str  | monailabel-admin                        | Admin role name                                         |
+| MONAI_LABEL_AUTH_ROLE_REVIEWER  | str  | monailabel-reviewer                     | Revierw role name                                       |
+| MONAI_LABEL_AUTH_ROLE_ANNOTATOR | str  | monailabel-annotator                    | Annotator role name                                     |
+| MONAI_LABEL_AUTH_ROLE_USER      | str  | monailabel-user                         | User role name                                          |
+| MONAI_LABEL_AUTH_TOKEN_USERNAME | str  | preferred_username                      | Key name to fetch user name field from JWT token        |
+| MONAI_LABEL_AUTH_TOKEN_EMAIL    | str  | email                                   | Key to fetch email field from JWT token                 |
+| MONAI_LABEL_AUTH_TOKEN_NAME     | str  | name                                    | Key to fetch name from JWT token                        |
+| MONAI_LABEL_AUTH_TOKEN_ROLES    | str  | realm_access#roles                      | Key to fetch roles assigned for the user from JWT token |
+
+**For Windows:**
+```bash
+set MONAI_LABEL_AUTH_ENABLE=True
+monailabel start_server -a sample-apps\radiology -s C:\Dataset\Radiology -c models segmentation_spleen
+```
+
+**For Ubuntu:**
+```bash
+export MONAI_LABEL_AUTH_ENABLE=True
+monailabel start_server -a sample-apps/radiology -s ~/Dataset/Radiology -c models segmentation_spleen
+```
+
+>_**If you are using different ClientID or RealmURI etc.. make sure you to set the corresponding configs before starting the server.**_
+
 # Using 3D Slicer
 ## As normal user
 ## As Admin
