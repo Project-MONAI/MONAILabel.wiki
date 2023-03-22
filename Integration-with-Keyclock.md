@@ -1,15 +1,6 @@
 # Overview
 This page explains how we can integration MONAI Label with [Keyclock](https://www.keycloak.org/) for User Authentication and Role Based Access.
 
-Following are the 4 roles defined by MONAI Label for role based access.
-
-1. monailabel-admin
-2. monailabel-reviewer
-3. monailabel-annotator
-4. monailabel-user
-
-> Name of the roles can be customized via [MONAI Label configs](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/config.py).
-
 # Installing Keyclock
 1. [Before you start](https://www.keycloak.org/getting-started/getting-started-zip#_before_you_start)
 1. [Download Keycloak](https://www.keycloak.org/getting-started/getting-started-zip#_download_keycloak)
@@ -24,6 +15,14 @@ Following are the 4 roles defined by MONAI Label for role based access.
 1. [Create Client](https://www.keycloak.org/getting-started/getting-started-zip#_secure_the_first_application) with Client ID as `monailabel-app`
 
 ## Add Groups/Roles
+Create following roles
+1. `monailabel-admin` - all admins will be assigned with this role.
+1. `monailabel-reviewer` - all reviewers will be assigned with this role.
+1. `monailabel-annotator` - all annotators will be assigned with this role.
+1. `monailabel-user` - all (normal) users will be assigned with this role.
+
+> Name of the roles can be customized via [MONAI Label configs](https://github.com/Project-MONAI/MONAILabel/blob/main/monailabel/config.py).
+
 ## Add Users and assign roles
 # Enable Auth in MONAI Label
 # Using 3D Slicer
