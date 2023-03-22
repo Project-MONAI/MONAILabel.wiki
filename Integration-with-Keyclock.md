@@ -86,6 +86,25 @@ monailabel start_server -a sample-apps/radiology -s ~/Dataset/Radiology -c model
 
 >_**If you are using different ClientID or RealmURI etc.. make sure you to set the corresponding configs before starting the server.**_
 
+![image](https://user-images.githubusercontent.com/7339051/227024184-bff8c0dc-0b6f-4c25-b0ac-41460c017716.png)
+
+## API Access control
+Visit http://127.0.0.1:8000/ on web-browser to understand which are roles have access to MONAI Label REST APIs.
+![image](https://user-images.githubusercontent.com/7339051/227026915-c28b27aa-8809-4ae5-b7b4-66c6216e1796.png)
+
+
 # Using 3D Slicer
+Use preview version of 3D Slicer.  If you have already installed, you may have to uninstall and install new one.
+Otherwise the flexible way is to configure/install MONAI Label plugin in developer mode.
+Please refer [here...](https://github.com/Project-MONAI/MONAILabel/tree/main/plugins/slicer#install-plugin-in-developer-mode)
+
 ## As normal user
-## As Admin
+Open 3D Slicer and switch to MONAI Label plugin.  When you refresh the MONAI Label server and if Auth is enabled, it will automatically prompt for login.  Enter user name and password.  In this case, you can try normal user.
+
+![image](https://user-images.githubusercontent.com/7339051/227025544-074af277-e27e-4ae4-8b61-47c0747cb2d2.png)
+
+As a normal user you can fetch new image and run inference.  However you can save annotations or run training.  Server will throw an error if you run any operation that is not permitted.  And in such case you can reload MONAILabel Plugin (or restart 3D Slicer) to login as different user.
+
+<img src="https://user-images.githubusercontent.com/7339051/227027441-90c5eff1-3b86-4159-9065-68dd93947677.png" alt="" width="500"/>
+
+
