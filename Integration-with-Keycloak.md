@@ -1,7 +1,7 @@
 # Overview
-This page explains how we can integration MONAI Label with [Keyclock](https://www.keycloak.org/) for User Authentication and Role Based Access.
+This page explains how we can integration MONAI Label with [Keycloak](https://www.keycloak.org/) for User Authentication and Role Based Access.
 
-# Installing Keyclock
+# Installing Keycloak
 1. [Before you start](https://www.keycloak.org/getting-started/getting-started-zip#_before_you_start)
 1. [Download Keycloak](https://www.keycloak.org/getting-started/getting-started-zip#_download_keycloak)
 1. [Start Keycloak](https://www.keycloak.org/getting-started/getting-started-zip#_start_keycloak)
@@ -104,7 +104,7 @@ Open 3D Slicer and switch to MONAI Label plugin.  When you refresh the MONAI Lab
 
 ![image](https://user-images.githubusercontent.com/7339051/227025544-074af277-e27e-4ae4-8b61-47c0747cb2d2.png)
 
-As a normal user you can fetch new image and run inference.  However you can save annotations or run training.  Server will throw an error if you run any operation that is not permitted.  And in such case you can reload MONAILabel Plugin (or restart 3D Slicer) to login as different user.
+As a normal user you can fetch new image and run inference.  However when you can save annotations or run training,  server will throw an error if you run any operation that is not permitted.  And in such case you can reload MONAILabel Plugin (or restart 3D Slicer) to login as different user.
 
 <img src="https://user-images.githubusercontent.com/7339051/227027441-90c5eff1-3b86-4159-9065-68dd93947677.png" alt="" width="500"/>
 
