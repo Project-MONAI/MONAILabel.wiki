@@ -61,7 +61,7 @@ Following are corresponding [configs](https://github.com/Project-MONAI/MONAILabe
 |---------------------------------|------|-----------------------------------------|---------------------------------------------------------|
 | MONAI_LABEL_AUTH_ENABLE         | bool | False                                   | Enable or Disable Auth                                  |
 | MONAI_LABEL_AUTH_REALM_URI      | str  | http://localhost:8080/realms/monailabel | Realm URI for Auth Server                               |
-| MONAI_LABEL_AUTH_TIMEOUT        | int  | 10                                      | Connect Timeout to Auth Server                          |
+| MONAI_LABEL_AUTH_TIMEOUT        | int  | 10                                      | Connect Timeout (in seconds) to Auth Server             |
 | MONAI_LABEL_AUTH_CLIENT_ID      | str  | monailabel-app                          | Client ID for Auth Server                               |
 | MONAI_LABEL_AUTH_ROLE_ADMIN     | str  | monailabel-admin                        | Admin role name                                         |
 | MONAI_LABEL_AUTH_ROLE_REVIEWER  | str  | monailabel-reviewer                     | Revierw role name                                       |
