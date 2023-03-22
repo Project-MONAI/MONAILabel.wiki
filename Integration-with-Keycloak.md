@@ -46,8 +46,16 @@ Assign corresponding roles to each of the groups.
 <tr><td>MONAILabel Users</td><td><ul><li>monailabel-user</li></td></tr>
 </table>
 
-Example:
 ![image](https://user-images.githubusercontent.com/7339051/227005765-d9217e8b-9040-4250-a3fc-326657858c33.png)
+
+### Assign user to group
+Assign corresponding group to each of the users.
+![image](https://user-images.githubusercontent.com/7339051/227031285-74ffe962-40da-4a88-aaa7-9e7df7fca07d.png)
+
+### Verify roles for an user
+Go to Role Mapping section and verify if user is having the required roles via group.  You can also assign direct roles if want to skip group.
+![image](https://user-images.githubusercontent.com/7339051/227031958-b2a741f0-9d65-423a-8b6c-b3f19c17bde1.png)
+
 
 
 # Enable Auth in MONAI Label
