@@ -94,9 +94,10 @@ Visit http://127.0.0.1:8000/ on web-browser to understand which are roles have a
 
 
 # Using 3D Slicer
-Use preview version of 3D Slicer.  If you have already installed, you may have to uninstall and install new one.
-Otherwise the flexible way is to configure/install MONAI Label plugin in developer mode.
-Please refer [here...](https://github.com/Project-MONAI/MONAILabel/tree/main/plugins/slicer#install-plugin-in-developer-mode)
+Use latest version of 3D Slicer(https://download.slicer.org/).  Preview version is more preferred.
+
+If you have already installed MONAI Label plugin, you have to uninstall existing one.
+Please configure/install MONAI Label plugin in [developer mode](https://github.com/Project-MONAI/MONAILabel/tree/main/plugins/slicer#install-plugin-in-developer-mode).
 
 ## As normal user
 Open 3D Slicer and switch to MONAI Label plugin.  When you refresh the MONAI Label server and if Auth is enabled, it will automatically prompt for login.  Enter user name and password.  In this case, you can try normal user.
