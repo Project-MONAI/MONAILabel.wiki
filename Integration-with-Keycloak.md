@@ -9,7 +9,7 @@ This page explains how we can integration MONAI Label with [Keycloak](https://ww
 1. [Log in to the Admin Console](https://www.keycloak.org/getting-started/getting-started-zip#_log_in_to_the_admin_console)
 1. [Create a realm](https://www.keycloak.org/getting-started/getting-started-zip#_create_a_realm) with Realm name `monailabel`
 1. [Create a user](https://www.keycloak.org/getting-started/getting-started-zip#_create_a_user)
-    * Create user with Username `admin`
+    * Create user with Username `monai`
     * Create user with Username `user`
 1. [Log in to the Account Console](https://www.keycloak.org/getting-started/getting-started-zip#_log_in_to_the_account_console)
 1. [Create Client](https://www.keycloak.org/getting-started/getting-started-zip#_secure_the_first_application) with Client ID as `monailabel-app`
