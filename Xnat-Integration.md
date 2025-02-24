@@ -22,6 +22,7 @@ Xnat provides the following features:
 ### 1.1 Get to xnat site
 Simplest way to get xnat up is using their docker compose to start xnat. 
 You should follow instructions here https://github.com/NrgXnat/xnat-docker-compose 
+![xnat_login](https://github.com/user-attachments/assets/0e3f0506-c063-48ac-ae26-b9fec6a9ece0)
 
 ### 1.2 setup xnat 
 Frist time to log in to xnat you will setup some general information. 
@@ -62,11 +63,11 @@ Go to xnat then go to
 1. Click project1
 2. Select any subject 
 3. Click "view Images" on the right hand side 
-<p align = "center"><img src="./images/xnat_viewimage.png" alt="drawing" width="700"/></p>
+![xnat_viewimage](https://github.com/user-attachments/assets/81d8d5ae-fcc8-4fc1-855a-4fcc626fa9e8)
 4. From right hand side, Click on options --> preferences
-<p align = "center"><img src="./images/xnat_ohif_preference.png" alt="drawing" width="400"/></p>
+![xnat_ohif_preference](https://github.com/user-attachments/assets/6be91d6c-fddf-4c0f-93e0-5b73b286f43f)
 5. Select monai label from the experimental tab
-<p align = "center"><img src="./images/xnat_ohif_experimental.png" alt="drawing" width="400"/></p>
+![xnat_ohif_experimental](https://github.com/user-attachments/assets/ba0b8b20-9111-4011-b087-34576a01064c)
 6. After step above, a new button `monai label` should appear in the `mask` toolbar
-<p align = "center"><img src="./images/xnat_ohif_select_ml.png" alt="drawing" width="900"/></p>
-![xnat_ohif_preference](https://github.com/user-attachments/assets/8951cbe4-543e-4ad8-abbc-5928d99f3262)
+![xnat_ohif_select_ml](https://github.com/user-attachments/assets/974d27a4-4046-4642-833b-997558354bcf)
+
