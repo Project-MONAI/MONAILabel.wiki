@@ -1,7 +1,6 @@
-# MONAI Label Integration with Xant
 
-## 1. Xnat
-### 1.0 What is Xnat 
+# 1. Xnat
+## 1.1 What is Xnat 
 According to [Xnat main site](https://www.xnat.org/), 
 XNAT is an open source imaging informatics platform developed by the Neuroinformatics Research Group at Washington University. 
 XNAT was originally developed at Washington University in the Buckner Lab, which is now located at Harvard University. 
@@ -19,16 +18,16 @@ Xnat provides the following features:
 5- Modular Extensibility: Expand the capabilities of your XNAT to meet your needs.
 6- Developer Community: Benefit from an active and engaged set of XNAT power users.
 
-### 1.1 Get to xnat site
+## 1.2 Get to xnat site
 Simplest way to get xnat up is using their docker compose to start xnat. 
 You should follow instructions here https://github.com/NrgXnat/xnat-docker-compose 
 ![xnat_login](https://github.com/user-attachments/assets/0e3f0506-c063-48ac-ae26-b9fec6a9ece0)
 
-### 1.2 setup xnat 
+## 1.3 setup xnat 
 Frist time to log in to xnat you will setup some general information. 
 You should create a project and push some dicom data to it. Xnat comes with a dicom receiver defaults to port 8104. 
 
-## 2. Setup XNAT-OHIF
+# 2. Setup XNAT-OHIF
 Next we need to set the address of monai label server in the xnat ohif plugin
 ```
 USER_PASS="admin:admin"
@@ -55,9 +54,9 @@ export MONAI_LABEL_DICOMWEB_CONVERT_TO_NIFTI=false
 monailabel start_server --app apps/radiology --studies http://$HOST_NAME:80 --conf models segmentation_spleen
 ```
 
-## 3. Auto Segmentation with Xnat OHIF
+# 3. Auto Segmentation with Xnat OHIF
 
-### 3.1 MONAI Label Plugin
+## 3.1 MONAI Label Plugin
 
 Go to xnat then go to 
 1. Click project1
@@ -71,3 +70,7 @@ Go to xnat then go to
 6. After step above, a new button `monai label` should appear in the `mask` toolbar
 ![xnat_ohif_select_ml](https://github.com/user-attachments/assets/974d27a4-4046-4642-833b-997558354bcf)
 
+## 3.2 Run Auto Segmentation
+Similar OHIF you will connect to monai label server and see all the models.
+You should select a model and run inference to trigger a call to monai label to run inference.
+After couple of minutes you would see the segmentation result in the OHIF viewer.
