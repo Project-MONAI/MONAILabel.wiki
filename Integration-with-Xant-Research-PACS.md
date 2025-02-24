@@ -38,7 +38,10 @@ ROOTURL=HOST_NAME+":81"
         -d "[ \"$AIAASERVERPORT\"]"
 ```
 
+# 2.1 Start monai label with xnat datastore 
 
+Monai label is able to use multiple data stores including cloud. Here we will point it to xnat datastore 
+![monailabel_arch_xnat](https://github.com/user-attachments/assets/d213b4bf-f063-400a-b007-230f2e4a3de7)
 
 ```
 export MONAI_LABEL_DATASTORE=xnat
