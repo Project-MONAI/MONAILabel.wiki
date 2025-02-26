@@ -77,3 +77,6 @@ Go to xnat then go to
 Similar OHIF you will connect to monai label server and see all the models.
 You should select a model and run inference to trigger a call to monai label to run inference.
 After couple of minutes you would see the segmentation result in the OHIF viewer.
+
+# Next steps
+Check out wiki on how to setup an [AI deployment workflow](https://github.com/Project-MONAI/MONAILabel/wiki/Deployment-Setup-in-a-Hospital-setting-using-Xnat-and-Monai-label)
