@@ -245,3 +245,44 @@ then use this new class as you batch infer, so you need to add these lines to yo
 After you see this working you need to go to even service on xnat to add an event. on "scan created" for your project or all projects then set action to the command you just created above "curl for monai label dli"
 
 ![Image](https://github.com/user-attachments/assets/dda898b8-e91d-4ceb-ba7f-7c22285883f1)
+
+# 3. Trigger workflow from hospital pacs
+The last step is to push a dicom study from your hospital to xnat. 
+## 3.1 Configure orthanc
+In this example we use othanc where you can configure it by setting up a destination in the orthanc config as 
+```
+  "DicomModalities" : {
+     // format as below
+     // "name show on orthanc" :["AEtitle","IP or host name",port]
+     "XNAT" : [ "XNAT", "dli-xnat-web", 8104 ]
+}
+```
+## 3.2 Auto route xnat to specific project
+With steps above you should be able to send dicom to xnat. 
+However, it would end up in the prearchive. 
+You can configure your xnat receiver to rout any image sent to certain port to a specific project. 
+To set up this you need to change the xnat dicom receiver configurations as show below. 
+Make sure to use the project ID (case sensitive)
+![image](https://github.com/user-attachments/assets/3fb1c8c3-0524-4beb-8d76-1a25e2b7d7d9)
+
+## 3.3 Push image from orthanc 
+Now you can select an image from orthanc and push it to xnat as shown below
+![image](https://github.com/user-attachments/assets/9dde0ddc-51b4-4acf-a388-5d7a58c9f8c5)
+
+# 4. Getting results back into xnat and hospital system
+Once you push the series, you should see it in xnat project and see monai label run inference on the volume.
+Dicom seg object should be generated and stored in xnat.
+In order to push the dicom seg back to your hospital ( orthanc in this example), more code need to be added to the `save_label` method in the `datastore/xnat.py`.
+
+We currently working on the rest of the workflow as:
+1. Saving bounding boxes back to xnat.
+2. Calculating tumor volumes and generating key images for each tumor.
+3. Generating pdf reports and saving it as dicom in xnat.
+4. Sending pdf reports to xnat PI and participants in the project.
+5. Burning contours for each tumor and converting to png then saving it a dicom. This is for pacs systems that can't display dicom seg. 
+6. Sending dicom seg and dicom pngs with burnt in contours to hospital pacs. 
+
+We were able to demo this but the code is still not fully optimized. 
+Please reach out if you are interested in these features.
+
+
