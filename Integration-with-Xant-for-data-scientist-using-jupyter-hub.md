@@ -21,6 +21,144 @@ You should start monai label server by following steps in this [integration with
 This would start monai label server on port 8000, However, this port is internal to the jupyter instance you are in. In order to expose this port we have installed a reverse proxy in the jupyter container. To check that monai label server is running try the url 
 http://basurl/proxy/8000/info/ the base url should be something as http://your_xnat_ip/jupyterhub/user/<yourusername>/<random_number_as_20250418T190212372Z>
 
+## 3. Setup curl command with token
+In this step we need to add a new command for xnat using the container service which will run a curl command to monai label. 
+This is similar to the setup we did in 
+However, here we need to modify the curl command to use a token and use the reverse proxy. 
+
+### 3.1 Get jupyter hub token
+Go to url http://<xnatip>/jupyterhub/hub/token. 
+You would need to login with the same xnat username/ password 
+![image](https://github.com/user-attachments/assets/3e9a2117-c4be-4913-a006-c6fe80714fae)
+click new token and copy it 
+
+### 3.2 Create new command 
+Go to plugin settings --> image & commands then create new command. 
+use json below to add the command 
+```
+{
+  "name": "jupyter_monailabel_project",
+  "label": "jupyter_monailabel_project",
+  "description": "Curl to monai label to run infer for all series of a project",
+  "version": "1.0",
+  "schema-version": "1.0",
+  "image": "curlimages/curl:latest",
+  "type": "docker",
+  "command-line": "curl -H 'Authorization: Bearer [jh_token]' -X 'POST' [monailabel_host]/[jh_user]/[jh_lab_id]/proxy/[monailabel_port]'/xnat/infer/'[monailabel_model]'?scope=project&run_sync=true' -H 'accept: application/json' -H 'Content-Type: application/json' -d '{\"image_ids\":[\"[PRJ_ID]/nosubject/noaccs/noscan/nosess\"] }' ",
+  "override-entrypoint": true,
+  "mounts": [],
+  "environment-variables": {
+    "monailabel_port": "8000",
+    "monailabel_host": "http://10.110.20.70/jupyterhub/user"
+  },
+  "ports": {},
+  "inputs": [
+    {
+      "name": "project_id",
+      "description": "The project id where the output DICOM should be stored to; if not provided the project id of the input series will be used.",
+      "type": "string",
+      "required": false,
+      "replacement-key": "[PRJ_ID]",
+      "command-line-flag": "",
+      "command-line-separator": "",
+      "select-values": []
+    },
+    {
+      "name": "monailabel_model",
+      "description": "model name to run",
+      "type": "string",
+      "required": true,
+      "replacement-key": "[monailabel_model]",
+      "command-line-flag": "",
+      "command-line-separator": "",
+      "select-values": []
+    },
+    {
+      "name": "jh_token",
+      "description": "Jupyter hub token",
+      "type": "string",
+      "required": true,
+      "replacement-key": "[jh_token]",
+      "command-line-flag": "",
+      "command-line-separator": "",
+      "select-values": []
+    },
+    {
+      "name": "jh_user",
+      "description": "Jupyter hub user name",
+      "type": "string",
+      "required": true,
+      "replacement-key": "[jh_user]",
+      "command-line-flag": "",
+      "command-line-separator": "",
+      "select-values": []
+    },
+    {
+      "name": "jh_lab_id",
+      "description": "Jupyter hub lab id ",
+      "type": "string",
+      "required": true,
+      "replacement-key": "[jh_lab_id]",
+      "command-line-flag": "",
+      "command-line-separator": "",
+      "select-values": []
+    }
+  ],
+  "outputs": [],
+  "xnat": [
+    {
+      "name": "user_monailabel_project",
+      "description": "Jupyter Monai Label project",
+      "contexts": [
+        "xnat:projectData"
+      ],
+      "external-inputs": [
+        {
+          "name": "project",
+          "description": "Input project",
+          "type": "Project",
+          "required": true,
+          "load-children": false
+        }
+      ],
+      "derived-inputs": [
+        {
+          "name": "project-id",
+          "type": "string",
+          "required": true,
+          "provides-value-for-command-input": "project_id",
+          "user-settable": false,
+          "load-children": true,
+          "derived-from-wrapper-input": "project",
+          "derived-from-xnat-object-property": "label",
+          "multiple": false
+        }
+      ],
+      "output-handlers": []
+    }
+  ],
+  "reserve-memory": 1000,
+  "network": "dli-network",
+  "container-labels": {},
+  "generic-resources": {},
+  "ulimits": {},
+  "secrets": []
+}
+```
+After creating the command you will need to enable it from the command configurations. 
+You would also need to enable it for your project by going to project settings as shown below.
+![image](https://github.com/user-attachments/assets/f691a027-7381-4663-9bbe-babc0c2efef5)
+
+
+## 4. Run inference on all scans in the project
+Once you create the command and enabled it, you should see a new command appear for your project as shown below  
+
+![image](https://github.com/user-attachments/assets/c51f8052-64f9-4d77-abd4-ad8851db5c10)
+
+Then you can should add information to run the command. you need your username, token you generated and the labID. labID is the numbers you can find in the jupyter lab url. if the url is http://xnat_ip/jupyterhub/user/admin/20250418T233921162Z/lab then you should use 20250418T233921162Z as your labID
+
+![image](https://github.com/user-attachments/assets/9fe8786c-2c6b-41cb-ad2a-5e57ed9fb209)
+
 
 ## See Also
 - Refer to [xnat integration wiki](https://github.com/Project-MONAI/MONAILabel/wiki/Integration-with-Xant-Research-PACS) for monai label set up with xnat
