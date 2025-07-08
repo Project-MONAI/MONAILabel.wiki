@@ -14,6 +14,8 @@ MONAI Label aims to fill the gap between developers creating new annotation appl
 
 To start using MONAI Label please visit the [Quick Installation page](https://github.com/Project-MONAI/MONAILabel/blob/main/README.md). For detailed information on the project, use cases, annotation paradigms please see below.
 
+Nvidia has created a [free self paced lab](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-HX-02+V1) showing all viewers and integration. Details about the lab can be found [here](https://github.com/Project-MONAI/MONAILabel/wiki/Free-self%E2%80%90paced-lab-showing-all-viewers-and-integrations). 
+
 ## Project Details
 * [Project overview](Overview)
 * [Annotation Paradigms](https://github.com/Project-MONAI/MONAILabel/wiki/Annotation-Paradigms)
